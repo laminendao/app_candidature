@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-27T15:08:41+00:00",
- "raw": 1474,
- "unique": 1355,
+ "generated": "2026-11-28T14:15:43+00:00",
+ "raw": 1399,
+ "unique": 1242,
  "sources": [
   {
    "id": "france_travail",
@@ -19,10 +19,10 @@
    "homepage": "https://www.adzuna.fr",
    "enabled": true,
    "state": "ok",
-   "count": 785,
+   "count": 726,
    "message": "",
    "warnings": [],
-   "seconds": 24.5
+   "seconds": 25.5
   },
   {
    "id": "cnrs",
@@ -30,10 +30,10 @@
    "homepage": "https://emploi.cnrs.fr/Offres/Recherche.aspx",
    "enabled": true,
    "state": "ok",
-   "count": 274,
+   "count": 267,
    "message": "",
    "warnings": [],
-   "seconds": 6.1
+   "seconds": 5.7
   },
   {
    "id": "inria",
@@ -41,7 +41,7 @@
    "homepage": "https://jobs.inria.fr/public/classic/fr/offres",
    "enabled": true,
    "state": "ok",
-   "count": 135,
+   "count": 134,
    "message": "",
    "warnings": [],
    "seconds": 2.8
@@ -55,7 +55,7 @@
    "count": 15,
    "message": "",
    "warnings": [],
-   "seconds": 1.1
+   "seconds": 1.7
   },
   {
    "id": "cesi",
@@ -66,7 +66,7 @@
    "count": 9,
    "message": "",
    "warnings": [],
-   "seconds": 2.2
+   "seconds": 2.1
   },
   {
    "id": "hellowork",
@@ -84,13 +84,13 @@
    "homepage": "https://mail.google.com",
    "enabled": true,
    "state": "warning",
-   "count": 256,
+   "count": 248,
    "message": "",
    "warnings": [
     "aucune offre reconnue dans « Partir, rester, revenir : telle est la question » (welcometothejungle.com)",
     "aucune offre reconnue dans « Confirmation de votre adresse électronique » (francetravail.fr)"
    ],
-   "seconds": 6.9
+   "seconds": 12.0
   },
   {
    "id": "rss",
