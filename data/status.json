@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T05:05:37+00:00",
- "raw": 1365,
- "unique": 1248,
+ "generated": "2026-12-04T05:59:39+00:00",
+ "raw": 1377,
+ "unique": 1260,
  "sources": [
   {
    "id": "france_travail",
@@ -19,10 +19,10 @@
    "homepage": "https://www.adzuna.fr",
    "enabled": true,
    "state": "ok",
-   "count": 720,
+   "count": 724,
    "message": "",
    "warnings": [],
-   "seconds": 24.6
+   "seconds": 23.1
   },
   {
    "id": "cnrs",
@@ -30,10 +30,10 @@
    "homepage": "https://emploi.cnrs.fr/Offres/Recherche.aspx",
    "enabled": true,
    "state": "ok",
-   "count": 260,
+   "count": 274,
    "message": "",
    "warnings": [],
-   "seconds": 6.1
+   "seconds": 6.9
   },
   {
    "id": "inria",
@@ -44,7 +44,7 @@
    "count": 117,
    "message": "",
    "warnings": [],
-   "seconds": 3.1
+   "seconds": 3.6
   },
   {
    "id": "sfds",
@@ -55,7 +55,7 @@
    "count": 15,
    "message": "",
    "warnings": [],
-   "seconds": 1.6
+   "seconds": 2.0
   },
   {
    "id": "cesi",
@@ -66,7 +66,7 @@
    "count": 9,
    "message": "",
    "warnings": [],
-   "seconds": 1.6
+   "seconds": 2.6
   },
   {
    "id": "hellowork",
@@ -84,12 +84,12 @@
    "homepage": "https://mail.google.com",
    "enabled": true,
    "state": "warning",
-   "count": 244,
+   "count": 238,
    "message": "",
    "warnings": [
     "aucune offre reconnue dans « Confirmation de votre adresse électronique » (francetravail.fr)"
    ],
-   "seconds": 5.8
+   "seconds": 9.8
   },
   {
    "id": "rss",
