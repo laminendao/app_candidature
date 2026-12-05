@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T05:59:39+00:00",
- "raw": 1377,
- "unique": 1260,
+ "generated": "2026-12-05T14:24:52+00:00",
+ "raw": 1400,
+ "unique": 1274,
  "sources": [
   {
    "id": "france_travail",
@@ -19,7 +19,7 @@
    "homepage": "https://www.adzuna.fr",
    "enabled": true,
    "state": "ok",
-   "count": 724,
+   "count": 703,
    "message": "",
    "warnings": [],
    "seconds": 23.1
@@ -30,10 +30,10 @@
    "homepage": "https://emploi.cnrs.fr/Offres/Recherche.aspx",
    "enabled": true,
    "state": "ok",
-   "count": 274,
+   "count": 280,
    "message": "",
    "warnings": [],
-   "seconds": 6.9
+   "seconds": 7.3
   },
   {
    "id": "inria",
@@ -41,10 +41,10 @@
    "homepage": "https://jobs.inria.fr/public/classic/fr/offres",
    "enabled": true,
    "state": "ok",
-   "count": 117,
+   "count": 124,
    "message": "",
    "warnings": [],
-   "seconds": 3.6
+   "seconds": 1.5
   },
   {
    "id": "sfds",
@@ -55,7 +55,7 @@
    "count": 15,
    "message": "",
    "warnings": [],
-   "seconds": 2.0
+   "seconds": 1.9
   },
   {
    "id": "cesi",
@@ -63,10 +63,10 @@
    "homepage": "https://lineact.cesi.fr/recrutement/",
    "enabled": true,
    "state": "ok",
-   "count": 9,
+   "count": 8,
    "message": "",
    "warnings": [],
-   "seconds": 2.6
+   "seconds": 1.9
   },
   {
    "id": "hellowork",
@@ -83,13 +83,11 @@
    "label": "Alertes e-mail",
    "homepage": "https://mail.google.com",
    "enabled": true,
-   "state": "warning",
-   "count": 238,
+   "state": "ok",
+   "count": 270,
    "message": "",
-   "warnings": [
-    "aucune offre reconnue dans « Confirmation de votre adresse électronique » (francetravail.fr)"
-   ],
-   "seconds": 9.8
+   "warnings": [],
+   "seconds": 10.5
   },
   {
    "id": "rss",
