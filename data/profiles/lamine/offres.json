@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05T14:24:52+00:00",
+ "generated": "2026-12-06T14:27:36+00:00",
  "profile": "lamine",
- "count": 1986,
+ "count": 2023,
  "offres": [
   {
    "source": "adzuna",
@@ -32,7 +32,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -273,7 +273,7 @@
    "why": "Cœur de ton expertise : maintenance prédictive, modèles de durée, fiabilité et vieillissement des actifs. Vérifier le lieu exact sur le site carrière SNCF.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -302,7 +302,7 @@
    "why": "Équipe StatSC (classification, réduction de dimension, multiblocs) : colle à IDFC et au feature clustering robuste. Date passée, mais un mail direct à la responsable d'équipe peut encore passer.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -331,7 +331,7 @@
    "why": "Classification et séries temporelles, dans ton établissement. Démarrage prévu sept./oct. : demander si le poste est encore ouvert.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -358,7 +358,7 @@
    "why": "Axes explicitement « IA explicable et de confiance » et analyse prédictive. Qualification CNU 27 exigée : tu l'as. Tu connais le labo de l'intérieur.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -423,6 +423,36 @@
   },
   {
    "source": "adzuna",
+   "source_id": "5992079936",
+   "title": "Ingénieure/ Ingénieur AIOps / MLOps",
+   "url": "https://www.adzuna.fr/details/5992079936?utm_medium=api&utm_source=b765adeb",
+   "org": "Groupe Talents Handicap",
+   "location": "Nord, Hauts-De-France",
+   "department": "",
+   "contract": "CDI",
+   "description": "Votre profil Vous maîtrisez : AIOps : modèles de détection d’anomalies et de séries temporelles, corrélation d’événements ; une plateforme AIOps est un plus. MLOps / LLMOps : MLflow, Kubeflow ou plateformes cloud (Azure ML, Vertex AI, SageMaker) ; outils d’observabilité LLM (Langfuse, Arize Phoenix, OpenLLMetry ou équivalent). Développement : Python obligatoire ; Kubernetes, Docker ; Terraform, Ansible, GitOps. Bonne connaissance des enjeux de conformité de l’IA et des données (AI Act, RGPD) et…",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5992079936",
+   "score": 75,
+   "fit": "hi",
+   "category": "ds",
+   "reasons": [
+    "séries temporelles",
+    "maintenance prédictive",
+    "Python / R"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
    "source_id": "5981250058",
    "title": "Ingénieure/ Ingénieur AIOps / MLOps",
    "url": "https://www.adzuna.fr/details/5981250058?utm_medium=api&utm_source=b765adeb",
@@ -447,7 +477,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -686,7 +716,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-03"
   },
@@ -1106,7 +1136,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -1229,6 +1259,35 @@
   },
   {
    "source": "adzuna",
+   "source_id": "5991347382",
+   "title": "Ingénieur en automatisation des tests en IA/Machine Learning /Deep Learning",
+   "url": "https://www.adzuna.fr/details/5991347382?utm_medium=api&utm_source=b765adeb",
+   "org": "Xpdeep",
+   "location": "Isère, Auvergne-Rhône-Alpes",
+   "department": "",
+   "contract": "temps plein",
+   "description": "À propos de Xpdeep Qui sommes-nous ? L’explicabilité en Intelligence Artificielle est un enjeu stratégique et de souveraineté européenne (RGPD et futur AI Act), en particulier dans les domaines sensibles liés à la sécurité, la défense, la protection des données privées et l'éthique des décisions. Notre startup deeptech XPDEEP ( https://xpdeep.com ), basée à Grenoble, développe une nouvelle génération de modèles de deep learning explicables, alliant performance, faible complexité et intelligibil…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991347382",
+   "score": 67,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "IA explicable",
+    "machine learning"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
    "source_id": "5967007601",
    "title": "Confirmed Machine Learning Engineer (Jobexit)",
    "url": "https://www.adzuna.fr/details/5967007601?utm_medium=api&utm_source=b765adeb",
@@ -1283,7 +1342,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -1313,7 +1372,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -1343,7 +1402,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -1495,7 +1554,7 @@
    "source_label": "SFdS (Société française de statistique)",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-23"
   },
   {
@@ -1619,14 +1678,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
    "source": "adzuna",
    "source_id": "5984528550",
    "title": "Data Scientist (h/f)",
-   "url": "https://www.adzuna.fr/details/5984528550?utm_medium=api&utm_source=b765adeb",
+   "url": "https://www.adzuna.fr/land/ad/5984528550?se=wgtdGYHx8RGlo5GB12f8tg&utm_medium=api&utm_source=b765adeb&v=8E015F58EF1069DA927C66841398A533FBE1599C",
    "org": "LHH Recruitment Solutions",
    "location": "Saint-Denis, Seine-Saint-Denis",
    "department": "",
@@ -1648,7 +1707,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -2118,7 +2177,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -2267,7 +2326,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -2457,38 +2516,38 @@
   },
   {
    "source": "adzuna",
-   "source_id": "5990713651",
-   "title": "Machine Learning Engineer F/H",
-   "url": "https://www.adzuna.fr/details/5990713651?utm_medium=api&utm_source=b765adeb",
-   "org": "Lydia Solutions",
-   "location": "Paris, Ile-de-France",
+   "source_id": "5991327085",
+   "title": "Ingénieur R&D en IA/Machine Learning/Deep Learning",
+   "url": "https://www.adzuna.fr/details/5991327085?utm_medium=api&utm_source=b765adeb",
+   "org": "Xpdeep",
+   "location": "Isère, Auvergne-Rhône-Alpes",
    "department": "",
-   "contract": "CDI",
-   "description": "En 2013, nous avons lancé l’application Lydia, un service très populaire de paiement entre amis et de cagnottes en ligne, avec un objectif en tête : permettre de tout payer de façon simple, rapide et sécurisée directement avec son téléphone. C’est avec la même exigence de simplicité d’usage que Lydia Solutions a lancé Sumeria, en 2024. Sumeria propose une gamme de services bancaires en ligne pour les particuliers. Au sein de l’équipe Data, composée d’un Data Scientist, de deux Data Analysts et …",
+   "contract": "temps plein",
+   "description": "À propos de Xpdeep Qui sommes-nous ? L’explicabilité en Intelligence Artificielle est un enjeu stratégique et de souveraineté européenne (RGPD et futur AI Act), en particulier dans les domaines sensibles liés à la sécurité, la défense, la protection des données privées et l'éthique des décisions. Notre startup deeptech XPDEEP ( https://xpdeep.com ), basée à Grenoble, développe une nouvelle génération de modèles de deep learning explicables, alliant performance, faible complexité et intelligibil…",
    "published": "2026-12-05",
    "deadline": null,
    "salary": "",
    "via": "",
    "extra": {},
-   "uid": "adzuna:5990713651",
+   "uid": "adzuna:5991327085",
    "score": 62,
    "fit": "mid",
-   "category": "ds",
+   "category": "rd",
    "reasons": [
-    "machine learning",
-    "zone géographique"
+    "IA explicable",
+    "machine learning"
    ],
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
    "source_id": "5990054682",
    "title": "Chef de Projet Statisticien / Data Scientist ? Fiabilité et Durabilité F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5990054682?se=whRnj7fw8RGdqNtYWevSpA&utm_medium=api&utm_source=b765adeb&v=8BAA587AAFBEC373130B086D96CAC101A8507312",
+   "url": "https://www.adzuna.fr/land/ad/5990054682?se=MG37GYHx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=b765adeb&v=8BAA587AAFBEC373130B086D96CAC101A8507312",
    "org": "SOM Ligeron",
    "location": "Bagneux, Antony",
    "department": "",
@@ -2509,7 +2568,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -2537,6 +2596,35 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990713651",
+   "title": "Machine Learning Engineer F/H",
+   "url": "https://www.adzuna.fr/details/5990713651?utm_medium=api&utm_source=b765adeb",
+   "org": "Lydia Solutions",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "CDI",
+   "description": "En 2013, nous avons lancé l’application Lydia, un service très populaire de paiement entre amis et de cagnottes en ligne, avec un objectif en tête : permettre de tout payer de façon simple, rapide et sécurisée directement avec son téléphone. C’est avec la même exigence de simplicité d’usage que Lydia Solutions a lancé Sumeria, en 2024. Sumeria propose une gamme de services bancaires en ligne pour les particuliers. Au sein de l’équipe Data, composée d’un Data Scientist, de deux Data Analysts et …",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990713651",
+   "score": 62,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "machine learning",
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -2565,7 +2653,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -2594,7 +2682,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -2652,7 +2740,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -2680,7 +2768,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -2738,7 +2826,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -2767,7 +2855,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -2796,7 +2884,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -2825,7 +2913,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -3786,6 +3874,35 @@
    "first_seen": "2026-11-06"
   },
   {
+   "source": "email",
+   "source_id": "82b15163bdaff759",
+   "title": "Post-doctorat - Méthodes de machine learning pour la simulation rapide des ondes de choc 3D - H/F",
+   "url": "https://www.linkedin.com/comm/jobs/view/4472550948/?trackingId=R%2FQ5Zbmp7splestju54%2FAA%3D%3D&refId=GbmtJmwrfnM8OiN0c3Bzlw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BybWisHfwSvqkDmFdUX6v%2Fg%3D%3D&midToken=AQEISyqAMf6QBg&midSig=0joPFKFerQUIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4472550948_ssid_1741961043_fmid_bbso98~mxbo2djo~qt_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4472550948_ssid_1741961043_fmid_bbso98~mxbo2djo~qt_crv_7-null-bbso98~mxbo2djo~qt-null-null&eid=bbso98-mxbo2djo-qt&otpToken=MTQxMGUyY2ZmNjQwODYyMGVjNGRmODZmZTdmNjQyNWJjMGQ2YjFkNTEzYWM5NmUzODJhNjRhYjYzMDQ3NTc4NTkwODcyMDY2NzVmYzk2MWE4M2ExMDdlN2JlYjhhMGQwNTQxZjUzYWM1MzIyNDMxNzExYmMwMzJkYzRhNTIzNGNiNjViYzdkZjM0NGI2ZiwyLDE%3D",
+   "org": "CEA",
+   "location": "Bruyères-le-Châtel",
+   "department": "",
+   "contract": "",
+   "description": "CEA · Bruyères-le-Châtel · Actively recruiting",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:82b15163bdaff759",
+   "score": 61,
+   "fit": "mid",
+   "category": "postdoc",
+   "reasons": [
+    "machine learning",
+    "profil docteur"
+   ],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-11-15"
+  },
+  {
    "source": "adzuna",
    "source_id": "5979057787",
    "title": "Senior Data Scientist - Freelance",
@@ -3875,35 +3992,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "source": "email",
-   "source_id": "82b15163bdaff759",
-   "title": "Post-doctorat - Méthodes de machine learning pour la simulation rapide des ondes de choc 3D - H/F",
-   "url": "https://www.linkedin.com/comm/jobs/view/4472550948/?trackingId=ABErJj6BvUvPpoJQA%2BN7GA%3D%3D&refId=XhhWBZMYRdG43Bqjwza85Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BK3qJRVFNQXm3n%2Fyciaq00w%3D%3D&midToken=AQEISyqAMf6QBg&midSig=1Yy2AdK_Fsrcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4472550948_ssid_1741961043_fmid_bbso98~mwhjj6rd~x_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4472550948_ssid_1741961043_fmid_bbso98~mwhjj6rd~x_crv_9-null-bbso98~mwhjj6rd~x-null-null&eid=bbso98-mwhjj6rd-x&otpToken=MGYzZWMyZDk4NWZiZjE2ODcwYjc4NTI3NzViOTNkMmFlZDg3YmViMjFjNzM4MzdiMjI5YmM0YzMyOTgyNjJhM2ZjZGJiMTU2ZjI1YzY1OGM1YWUwNWVlNjU4OGRiODg0NjBkNTk2MDIxZDI0YWU1YzIyZDliYjM1YjcwNjhlZmE4Mjk4M2U0ZDBhNWZlMiwyLDE%3D",
-   "org": "CEA",
-   "location": "Bruyères-le-Châtel",
-   "department": "",
-   "contract": "",
-   "description": "CEA · Bruyères-le-Châtel · 1 connection",
-   "published": "2026-11-15",
-   "deadline": null,
-   "salary": "",
-   "via": "LinkedIn",
-   "extra": {},
-   "uid": "email:82b15163bdaff759",
-   "score": 61,
-   "fit": "mid",
-   "category": "postdoc",
-   "reasons": [
-    "machine learning",
-    "profil docteur"
-   ],
-   "source_label": "Alertes e-mail",
-   "also_on": [],
-   "active": false,
-   "last_seen": "2026-11-22",
-   "first_seen": "2026-11-15"
-  },
-  {
    "source": "adzuna",
    "source_id": "5953863035",
    "title": "Post-Doctorat - Méthodes de Machine Learning pour la Simulation Rapide des Ondes de Choc 3D H/F",
@@ -3987,7 +4075,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -4016,7 +4104,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -4669,6 +4757,35 @@
   },
   {
    "source": "adzuna",
+   "source_id": "5992080390",
+   "title": "Data Scientist / GenAI | CDI | H/F",
+   "url": "https://www.adzuna.fr/details/5992080390?utm_medium=api&utm_source=b765adeb",
+   "org": "Eulidia",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "CDI",
+   "description": "Envie de travailler sur des cas d’usage concrets et variés, mêlant modélisation avancée et intelligence artificielle générative ? Nous recherchons un profil Data Scientist / GenAI de 5 ans d'expériences minimun capable d’intervenir sur un large spectre de problématiques : Modélisation scientifique (ex : propriétés physico-chimiques, estimation de seuils critiques) Optimisation et substitution (ex : recombinaison d’ingrédients sans altération produit) Prédiction et anticipation (ex : flux passag…",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5992080390",
+   "score": 58,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "machine learning",
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
    "source_id": "5989029505",
    "title": "Data Scientist – Datalab expérience client | Python, SAS & Power BI - Freelance",
    "url": "https://www.adzuna.fr/details/5989029505?utm_medium=api&utm_source=b765adeb",
@@ -4693,7 +4810,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -4722,7 +4839,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -4780,7 +4897,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -4809,7 +4926,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -4838,7 +4955,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -4981,18 +5098,9 @@
     "enseignement"
    ],
    "source_label": "Adzuna",
-   "also_on": [
-    {
-     "source": "adzuna",
-     "url": "https://www.adzuna.fr/details/5981349189?utm_medium=api&utm_source=b765adeb"
-    },
-    {
-     "source": "adzuna",
-     "url": "https://www.adzuna.fr/details/5981349188?utm_medium=api&utm_source=b765adeb"
-    }
-   ],
+   "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -5108,7 +5216,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -7672,6 +7780,35 @@
   },
   {
    "source": "adzuna",
+   "source_id": "5991349028",
+   "title": "Key Business Manager – Maintenance Prédictive & Contrôle Énergie H/F",
+   "url": "https://www.adzuna.fr/details/5991349028?utm_medium=api&utm_source=b765adeb",
+   "org": "DV GROUP",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "À propos de DV GROUP DV GROUP, 350 personnes, 50 millions d’euros de chiffre d’affaires, est leader national en systèmes automation and drive, partenaire Siemens. Dans le cadre de son développement, DV GROUP propose un poste de : KEY BUSINESS MANAGER - Maintenance Prédictive & Contrôle Énergie (H/F) Poste en CDI – Home Office Le poste Rattaché(e) à la Direction Commerciale, vous avez pour mission de développer l’activité Contrôle , centrée sur la maintenance prédictive et le contrôle énergétiqu…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991349028",
+   "score": 57,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "maintenance prédictive",
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
    "source_id": "5989809845",
    "title": "Expert-e en information statistique – Statisticien",
    "url": "https://www.adzuna.fr/details/5989809845?utm_medium=api&utm_source=b765adeb",
@@ -7695,7 +7832,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -7725,7 +7862,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -7783,7 +7920,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-07"
   },
   {
@@ -8273,7 +8410,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -8590,14 +8727,9 @@
     "maintenance prédictive"
    ],
    "source_label": "Adzuna",
-   "also_on": [
-    {
-     "source": "adzuna",
-     "url": "https://www.adzuna.fr/details/5981472300?utm_medium=api&utm_source=b765adeb"
-    }
-   ],
+   "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -8652,7 +8784,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-30"
   },
@@ -9465,7 +9597,7 @@
    "why": "Poste R&D qui cible explicitement les docteurs. L'annonce se retrouve sur Hellowork.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -9492,7 +9624,7 @@
    "why": "Statistique publique, études et publications : ton profil de statisticien ENSAE y est bien lu.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -9521,7 +9653,7 @@
    "why": "Statistique bayésienne sur données longitudinales, proche de chez toi. Attendus : inférence bayésienne, analyse d'images, C++.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -9548,7 +9680,7 @@
    "why": "Pilotage et performance bancaire : moins scientifique, mais stable, télétravail jusqu'à 3 j/sem. Ces offres sont dépubliées sans préavis.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -9575,7 +9707,7 @@
    "why": "Profil IoT/sécurité, mais en Île-de-France. Angle possible : données capteurs et maintenance prédictive sur systèmes cyber-physiques.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -9604,7 +9736,7 @@
    "why": "Données fonctionnelles et multiniveaux, même labo que toi. Démarrage prévu en septembre : vérifier s'il est encore ouvert.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -9631,7 +9763,7 @@
    "why": "Maintenance prédictive et séries temporelles comptent comme un « strong plus ». Point faible : ils attendent une thèse orientée LLM.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -9659,7 +9791,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-03"
   },
@@ -9699,6 +9831,35 @@
   },
   {
    "source": "adzuna",
+   "source_id": "5992080321",
+   "title": "Data Analyst/ Power BI Confirmé",
+   "url": "https://www.adzuna.fr/details/5992080321?utm_medium=api&utm_source=b765adeb",
+   "org": "EDC DIGITAL-IT",
+   "location": "Val-de-Marne, Ile-de-France",
+   "department": "",
+   "contract": "CDI",
+   "description": "Nous recherchons un Data Analyst expérimenté dans le domaine du Workplace pour une mission courte, estimée à environ deux mois. L’objectif serait d’analyser et de croiser nos données relatives aux stocks, aux demandes, aux consommations et aux historiques de renouvellement afin de fiabiliser nos projections d’investissement et de mieux anticiper les besoins en équipements Workplace. Le profil recherché devra idéalement disposer : d’une solide expérience en analyse de données et en modélisation …",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5992080321",
+   "score": 53,
+   "fit": "mid",
+   "category": "da",
+   "reasons": [
+    "statistique",
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
    "source_id": "5990458643",
    "title": "Consultant AMOA Data / Data Analyst - Freelance - CDI",
    "url": "https://www.adzuna.fr/details/5990458643?utm_medium=api&utm_source=b765adeb",
@@ -9723,7 +9884,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -10451,7 +10612,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -10479,7 +10640,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -10507,7 +10668,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -10535,7 +10696,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -10563,7 +10724,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -10591,7 +10752,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -10621,7 +10782,7 @@
    "source_label": "SFdS (Société française de statistique)",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -10682,7 +10843,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -10738,7 +10899,7 @@
    "source_label": "CNRS",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-28"
   },
   {
@@ -11165,7 +11326,7 @@
    "source_label": "CNRS",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-17"
   },
   {
@@ -11734,7 +11895,7 @@
    "source_label": "Inria",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-17"
   },
   {
@@ -11909,6 +12070,62 @@
    "first_seen": "2026-11-27"
   },
   {
+   "source": "email",
+   "source_id": "d6e7f42d48d762eb",
+   "title": "Data Scientist & AI Consultant",
+   "url": "https://www.linkedin.com/comm/jobs/view/4497710051/?trackingId=W38oZyatevx8wvalvMyAfQ%3D%3D&refId=2ugMGTAFyFm6sbCzU8wapw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BGn32sGJfQ9%2B%2BmfezLNVUMw%3D%3D&midToken=AQEISyqAMf6QBg&midSig=1Fhg4SRjhIUYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4497710051_ssid_1639218493_fmid_bbso98~mxbscp6t~t2_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4497710051_ssid_1639218493_fmid_bbso98~mxbscp6t~t2_crv_7-null-bbso98~mxbscp6t~t2-null-null&eid=bbso98-mxbscp6t-t2&otpToken=NjlhNjM5MGNjOTQyYWNlOTE5N2QwODRjYzk3YTI3ZjAyYjRmNjgyYTc2OGRhYzRmMmU0MDYwY2ZjOTUzNDAzZWIxZWE4ZDUxMjZmNDc3MWUyMzZkYTgwZDBiN2ViYzQzOGU4ZjdhYWVkYTI5MWZiZWI1NDU2YWZhYjI3MjE5NmI3YWViZGI4ODA5MmEzOSwyLDE%3D",
+   "org": "PPT Consulting",
+   "location": "Paris",
+   "department": "",
+   "contract": "",
+   "description": "PPT Consulting · Paris",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:d6e7f42d48d762eb",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "316cc2afdc50a017",
+   "title": "Ingénieur IA CONFIRME - Paris, France (H/F)",
+   "url": "https://www.linkedin.com/comm/jobs/view/4463024960/?trackingId=68VK0zMJEtg0noS5u7lqEA%3D%3D&refId=2ugMGTAFyFm6sbCzU8wapw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BGn32sGJfQ9%2B%2BmfezLNVUMw%3D%3D&midToken=AQEISyqAMf6QBg&midSig=1Fhg4SRjhIUYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4463024960_ssid_1639218493_fmid_bbso98~mxbscp6t~t2_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4463024960_ssid_1639218493_fmid_bbso98~mxbscp6t~t2_crv_7-null-bbso98~mxbscp6t~t2-null-null&eid=bbso98-mxbscp6t-t2&otpToken=NjlhNjM5MGNjOTQyYWNlOTE5N2QwODRjYzk3YTI3ZjAyYjRmNjgyYTc2OGRhYzRmMmU0MDYwY2ZjOTUzNDAzZWIxZWE4ZDUxMjZmNDc3MWUyMzZkYTgwZDBiN2ViYzQzOGU4ZjdhYWVkYTI5MWZiZWI1NDU2YWZhYjI3MjE5NmI3YWViZGI4ODA5MmEzOSwyLDE%3D",
+   "org": "Astek",
+   "location": "Paris (Hybrid)",
+   "department": "",
+   "contract": "",
+   "description": "Astek · Paris (Hybrid) · Actively recruiting · Easy Apply",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:316cc2afdc50a017",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
    "source": "adzuna",
    "source_id": "5990958087",
    "title": "Data Analyst BI & Gouvernance H/F",
@@ -11933,8 +12150,36 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990697170",
+   "title": "Data Analyst BI & Gouvernance H/F",
+   "url": "https://www.adzuna.fr/details/5990697170?utm_medium=api&utm_source=b765adeb",
+   "org": "",
+   "location": "Brest, Finistère",
+   "department": "",
+   "contract": "",
+   "description": "En tant que Data Analyst BI & Gouvernance H/F, vous rejoignez une équipe de 3 personnes au sein du pôle ERP M3 et contribuez à la valorisation des données au service de la performance de l'entreprise. Vos missions seront de : Recueillir et analyser les besoins des métiers afin de les traduire en indicateurs, reportings et outils d'aide à la décision. Assurer la qualité, la cohérence et la fiabilité des données en participant aux démarches de gouvernance et au suivi des indicateurs de qualité. E…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "40 000 – 45 000 €",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990697170",
+   "score": 50,
+   "fit": "mid",
+   "category": "da",
+   "reasons": [
+    "maintenance prédictive"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -11962,7 +12207,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -11995,25 +12240,25 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
-   "source_id": "5990714080",
-   "title": "IA Engineer / Data Scientist – IA Agentique F/H",
-   "url": "https://www.adzuna.fr/details/5990714080?utm_medium=api&utm_source=b765adeb",
-   "org": "ASTRELYA",
+   "source_id": "5991345458",
+   "title": "Data Engineer",
+   "url": "https://www.adzuna.fr/details/5991345458?utm_medium=api&utm_source=b765adeb",
+   "org": "Odysis",
    "location": "Paris, Ile-de-France",
    "department": "",
-   "contract": "CDI",
-   "description": "Astrelya est un cabinet de conseil franco-suisse, en très forte croissance depuis sa création en 2017, spécialisé dans la transformation digitale, l’excellence opérationnelle et l’innovation technologique. Il est composé de 300 experts passionnés. Le cabinet accompagne ses clients sur l’ensemble du cycle de transformation, depuis la phase de cadrage jusqu’à la mise en œuvre opérationnelle, avec une expertise forte en Data, IA, Cloud, DevOps et méthodes agiles. Astrelya se distingue par un modèl…",
+   "contract": "temps plein",
+   "description": "À propos de Odysis Qui sommes-nous ? Odysis est une Entreprise de Services du Numérique (ESN) spécialisée dans l’ingénierie et la gestion des données. Nous aidons les entreprises à transformer leurs données en leviers de performance et d'innovation. Nos valeurs chez Odysis : Service client avant tout : Nous nous engageons à fournir des solutions efficaces et documentées, sans chercher à nous rendre indispensables. Passion orientée valeur : Notre passion pour la technologie est au service de la …",
    "published": "2026-12-05",
    "deadline": null,
    "salary": "",
    "via": "",
    "extra": {},
-   "uid": "adzuna:5990714080",
+   "uid": "adzuna:5991345458",
    "score": 50,
    "fit": "mid",
    "category": "ds",
@@ -12023,8 +12268,36 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991319694",
+   "title": "Senior MLOps Engineer – R&PD",
+   "url": "https://www.adzuna.fr/details/5991319694?utm_medium=api&utm_source=b765adeb",
+   "org": "Ekimetrics",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Since 2006, Ekimetrics has helped organizations turn their decisions into a lasting competitive advantage through AI solutions. Our dual ambition is to combine performance and sustainability to build durable leadership. Our solutions are a unique combination of People and technology. Our Eki.Decisions platform complements the expertise of our teams in marketing, commercial effectiveness and data science, connecting AI to the decisions that shape the whole organization. With a fully in-house tea…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "58 000 – 67 000 €",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991319694",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -12051,7 +12324,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -12079,25 +12352,58 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
-   "source_id": "5989813010",
-   "title": "AI Engineer (Agentic Systems)",
-   "url": "https://www.adzuna.fr/details/5989813010?utm_medium=api&utm_source=b765adeb",
-   "org": "Sovos Compliance",
+   "source_id": "5991336984",
+   "title": "Data engineer senior",
+   "url": "https://www.adzuna.fr/details/5991336984?utm_medium=api&utm_source=b765adeb",
+   "org": "Artelys",
    "location": "Paris, Ile-de-France",
    "department": "",
-   "contract": "",
-   "description": "AI Engineer (Agentic Systems) Product Development · Full-Time · France Build Your Future With Us The digitization of tax compliance is fundamentally changing global commerce and how businesses need to operate and grow. Governments now have real-time visibility into business data, creating new challenges and new opportunities for organizations around the world. At Sovos, we're transforming tax compliance from a business requirement into a driver of growth through AI-powered technology that deliv…",
-   "published": "2026-12-04",
+   "contract": "temps plein",
+   "description": "About Artelys Joining Artelys means, above all, becoming part of a stimulating environment, made up of passionate experts and giving yourself the opportunity to take part in projects addressing various complex issues, notably addressing the major challenges of our time. Artelys implements quantitative decision-support solutions, involving decision science models and algorithms; statistics, data analysis, artificial intelligence, numerical optimisation, and operations research. Its activities ar…",
+   "published": "2026-12-05",
    "deadline": null,
    "salary": "",
    "via": "",
    "extra": {},
-   "uid": "adzuna:5989813010",
+   "uid": "adzuna:5991336984",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/details/5991333817?utm_medium=api&utm_source=b765adeb"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991335906",
+   "title": "Data & AI Engineer",
+   "url": "https://www.adzuna.fr/details/5991335906?utm_medium=api&utm_source=b765adeb",
+   "org": "Sanofi",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Le contenu du poste est libellé en anglais car il nécessite de nombreuses interactions avec nos filiales à l’international, l'anglais étant la langue de travail. This job offer is accessible to all, regardless of gender. Job title : Data & AI Engineer Location: Paris Work arrangements: Hybrid (Monday, Tuesday, Wednesday onsite) About the job We are a global biopharmaceutical company focused on human health. Our purpose is to find treatment to fight pain and ease suffering. We combine breakthrou…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "54 400 – 72 533 €",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991335906",
    "score": 50,
    "fit": "mid",
    "category": "ds",
@@ -12107,6 +12413,174 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991318993",
+   "title": "AI Engineer",
+   "url": "https://www.adzuna.fr/details/5991318993?utm_medium=api&utm_source=b765adeb",
+   "org": "Blue Yonder",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "About the Role We are looking for an AI Engineer to help build Blue Yonder's next generation of AI-powered products. As part of Blue Yonder's Autonomy Labs, you will work with experienced software engineers, model-training teams, data engineers, researchers, and product owners to develop agents that operate within real supply chain and retail workflows. You will contribute to the services, APIs, evaluation systems, data flows, and development environments that allow us to train, test, deploy, a…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991318993",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990718633",
+   "title": "Data & AI Engineer",
+   "url": "https://www.adzuna.fr/land/ad/5990718633?se=8B9uFoHx8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=08BDB4D2FD90215DEE033A2CBD900317883C939F",
+   "org": "Sanofi Group",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "",
+   "description": "Paris Full time R2846156 _Le contenu du poste est libellé en anglais car il nécessite de nombreuses interactions avec nos filiales à l'international, l'anglais étant la langue de travail._ _This job offer is accessible to all, regardless of gender._ Job title : _Data & AI Engineer_ _Location: Paris_ _Work arrangements: Hybrid (Monday, Tuesday, Wednesday onsite)_ _About the job_ We are a global biopharmaceutical company focused on human health. Our purpose is to find treatment to fight pain an…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990718633",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "11ed4a3b531f1120",
+   "title": "Data Scientist – Hedge Fund (client final) – CDI – 75 – 120/180 K€",
+   "url": "https://www.linkedin.com/comm/jobs/view/4457795924/?trackingId=AMoW06GrRAX%2FoQk8ccjSWA%3D%3D&refId=YKVm1nffvfxB1McRuRPm4A%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BWQcnthr%2FTtebQIVF%2FL3sLg%3D%3D&midToken=AQEISyqAMf6QBg&midSig=2LZ1faIGiYTIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4457795924_ssid_1639218493_fmid_bbso98~mxalhhmv~p7_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4457795924_ssid_1639218493_fmid_bbso98~mxalhhmv~p7_crv_7-null-bbso98~mxalhhmv~p7-null-null&eid=bbso98-mxalhhmv-p7&otpToken=ZWNhYjk2ZDM4NTUwNzgzMTQ4NDk5NjlkMzk3ZjVjNTE1NGMzNzc1OWE0OWYwMTA5ZDM2NDg4NzU2NjA2NGQyMmFmNjg0ZDY2MDRmODQwZWIxNzg2Zjk5MjIwMjg2NTRiOTFkNDhmMWNjMDg5ODFjZDI1YzRjM2QzZTlmMDQ3YmY0MzBiODEwOTE0YzUxZSwyLDE%3D",
+   "org": "MR SEARCH",
+   "location": "Paris (On-site)",
+   "department": "",
+   "contract": "",
+   "description": "MR SEARCH · Paris (On-site) · Actively recruiting · Easy Apply",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:11ed4a3b531f1120",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "645a33613c0068e6",
+   "title": "Data Scientist & AI Consultant",
+   "url": "https://www.linkedin.com/comm/jobs/view/4498557726/?trackingId=C%2FMuUyNsQYNeNHw0fz%2BkNg%3D%3D&refId=YKVm1nffvfxB1McRuRPm4A%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BWQcnthr%2FTtebQIVF%2FL3sLg%3D%3D&midToken=AQEISyqAMf6QBg&midSig=2LZ1faIGiYTIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4498557726_ssid_1639218493_fmid_bbso98~mxalhhmv~p7_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4498557726_ssid_1639218493_fmid_bbso98~mxalhhmv~p7_crv_7-null-bbso98~mxalhhmv~p7-null-null&eid=bbso98-mxalhhmv-p7&otpToken=ZWNhYjk2ZDM4NTUwNzgzMTQ4NDk5NjlkMzk3ZjVjNTE1NGMzNzc1OWE0OWYwMTA5ZDM2NDg4NzU2NjA2NGQyMmFmNjg0ZDY2MDRmODQwZWIxNzg2Zjk5MjIwMjg2NTRiOTFkNDhmMWNjMDg5ODFjZDI1YzRjM2QzZTlmMDQ3YmY0MzBiODEwOTE0YzUxZSwyLDE%3D",
+   "org": "Sia",
+   "location": "Paris (On-site)",
+   "department": "",
+   "contract": "",
+   "description": "Sia · Paris (On-site) · 2 connections · Easy Apply",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:645a33613c0068e6",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "14b014a3a743296c",
+   "title": "Data Scientist IA - H/F",
+   "url": "https://www.linkedin.com/comm/jobs/view/4496125528/?trackingId=lfAJIaKGUTQT650GiUs0eQ%3D%3D&refId=YKVm1nffvfxB1McRuRPm4A%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BWQcnthr%2FTtebQIVF%2FL3sLg%3D%3D&midToken=AQEISyqAMf6QBg&midSig=2LZ1faIGiYTIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4496125528_ssid_1639218493_fmid_bbso98~mxalhhmv~p7_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4496125528_ssid_1639218493_fmid_bbso98~mxalhhmv~p7_crv_7-null-bbso98~mxalhhmv~p7-null-null&eid=bbso98-mxalhhmv-p7&otpToken=ZWNhYjk2ZDM4NTUwNzgzMTQ4NDk5NjlkMzk3ZjVjNTE1NGMzNzc1OWE0OWYwMTA5ZDM2NDg4NzU2NjA2NGQyMmFmNjg0ZDY2MDRmODQwZWIxNzg2Zjk5MjIwMjg2NTRiOTFkNDhmMWNjMDg5ODFjZDI1YzRjM2QzZTlmMDQ3YmY0MzBiODEwOTE0YzUxZSwyLDE%3D",
+   "org": "Free-Work",
+   "location": "Paris (Hybrid)",
+   "department": "",
+   "contract": "",
+   "description": "Free-Work · Paris (Hybrid) · €55K-€60K / year · 1 school alum",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "€55K-€60K / year",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:14b014a3a743296c",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990714080",
+   "title": "IA Engineer / Data Scientist – IA Agentique F/H",
+   "url": "https://www.adzuna.fr/details/5990714080?utm_medium=api&utm_source=b765adeb",
+   "org": "ASTRELYA",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "CDI",
+   "description": "Astrelya est un cabinet de conseil franco-suisse, en très forte croissance depuis sa création en 2017, spécialisé dans la transformation digitale, l’excellence opérationnelle et l’innovation technologique. Il est composé de 300 experts passionnés. Le cabinet accompagne ses clients sur l’ensemble du cycle de transformation, depuis la phase de cadrage jusqu’à la mise en œuvre opérationnelle, avec une expertise forte en Data, IA, Cloud, DevOps et méthodes agiles. Astrelya se distingue par un modèl…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990714080",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -12135,8 +12609,36 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-13"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5989813010",
+   "title": "AI Engineer (Agentic Systems)",
+   "url": "https://www.adzuna.fr/details/5989813010?utm_medium=api&utm_source=b765adeb",
+   "org": "Sovos Compliance",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "",
+   "description": "AI Engineer (Agentic Systems) Product Development · Full-Time · France Build Your Future With Us The digitization of tax compliance is fundamentally changing global commerce and how businesses need to operate and grow. Governments now have real-time visibility into business data, creating new challenges and new opportunities for organizations around the world. At Sovos, we're transforming tax compliance from a business requirement into a driver of growth through AI-powered technology that deliv…",
+   "published": "2026-12-04",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5989813010",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
@@ -12168,7 +12670,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -12196,7 +12698,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -12224,36 +12726,8 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5987246354",
-   "title": "DATA SCIENTIST JUNIOR - CDI",
-   "url": "https://www.adzuna.fr/details/5987246354?utm_medium=api&utm_source=b765adeb",
-   "org": "Collective.work",
-   "location": "8ème Arrondissement, Paris",
-   "department": "",
-   "contract": "CDI temps plein",
-   "description": "Description du poste Salaire: A définir DATA SCIENTIST JUNIOR (H/F) Localisation : Île-de-France Télétravail : 2 jours par semaine Contrat : Freelance / Prestation Démarrage : À convenir CONTEXTE Pour le compte d'un grand acteur bancaire, nous recherchons un Data Scientist afin de renforcer une équipe spécialisée en Data Science et IA, intervenant sur des projets d'analyse et de modélisation des comportements clients. MISSIONS Analyser les comportements clients : conquête, fidélisation et attri…",
-   "published": "2026-12-03",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5987246354",
-   "score": 50,
-   "fit": "mid",
-   "category": "ds",
-   "reasons": [
-    "zone géographique"
-   ],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-03"
   },
   {
    "source": "email",
@@ -12280,7 +12754,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -12308,8 +12782,36 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-12"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5987246354",
+   "title": "DATA SCIENTIST JUNIOR - CDI",
+   "url": "https://www.adzuna.fr/details/5987246354?utm_medium=api&utm_source=b765adeb",
+   "org": "Collective.work",
+   "location": "8ème Arrondissement, Paris",
+   "department": "",
+   "contract": "CDI temps plein",
+   "description": "Description du poste Salaire: A définir DATA SCIENTIST JUNIOR (H/F) Localisation : Île-de-France Télétravail : 2 jours par semaine Contrat : Freelance / Prestation Démarrage : À convenir CONTEXTE Pour le compte d'un grand acteur bancaire, nous recherchons un Data Scientist afin de renforcer une équipe spécialisée en Data Science et IA, intervenant sur des projets d'analyse et de modélisation des comportements clients. MISSIONS Analyser les comportements clients : conquête, fidélisation et attri…",
+   "published": "2026-12-03",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5987246354",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "adzuna",
@@ -12481,34 +12983,6 @@
   },
   {
    "source": "adzuna",
-   "source_id": "5986477436",
-   "title": "Consultant(e) Data Scientist / AI Engineer",
-   "url": "https://www.adzuna.fr/details/5986477436?utm_medium=api&utm_source=b765adeb",
-   "org": "Licorne Society",
-   "location": "Paris, Ile-de-France",
-   "department": "",
-   "contract": "temps plein",
-   "description": "Licorne Society a été missionné par un cabinet de conseil en pleine croissance pour les aider à trouver leur Consultant(e) Data Scientist / AI Engineer Candidatures acceptées uniquement si vous êtes diplomé de Polytechnique, ENSTA, IMT Atlantique ou Mines Alès, Centrale, Mines ParisTech, Nancy, Albi ou Saint Etienne, Télécom Paris, Les Arts et Métiers, EPFL, Ponts ParisTech, ISAE-SUPAERO, INSA Lyon, ENSAE, AgroParisTech, Dauphine, ENS Paris-Saclay UNIQUEMENT Rémunération : 45-60k Bureaux : Sain…",
-   "published": "2026-12-02",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5986477436",
-   "score": 50,
-   "fit": "mid",
-   "category": "ds",
-   "reasons": [
-    "zone géographique"
-   ],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "adzuna",
    "source_id": "5986257050",
    "title": "Ingénieur Data Ops — H/F",
    "url": "https://www.adzuna.fr/details/5986257050?utm_medium=api&utm_source=b765adeb",
@@ -12532,7 +13006,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -12560,7 +13034,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -12588,7 +13062,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -12616,6 +13090,34 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5986477436",
+   "title": "Consultant(e) Data Scientist / AI Engineer",
+   "url": "https://www.adzuna.fr/details/5986477436?utm_medium=api&utm_source=b765adeb",
+   "org": "Licorne Society",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Licorne Society a été missionné par un cabinet de conseil en pleine croissance pour les aider à trouver leur Consultant(e) Data Scientist / AI Engineer Candidatures acceptées uniquement si vous êtes diplomé de Polytechnique, ENSTA, IMT Atlantique ou Mines Alès, Centrale, Mines ParisTech, Nancy, Albi ou Saint Etienne, Télécom Paris, Les Arts et Métiers, EPFL, Ponts ParisTech, ISAE-SUPAERO, INSA Lyon, ENSAE, AgroParisTech, Dauphine, ENS Paris-Saclay UNIQUEMENT Rémunération : 45-60k Bureaux : Sain…",
+   "published": "2026-12-02",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5986477436",
+   "score": 50,
+   "fit": "mid",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-03"
   },
@@ -12868,7 +13370,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -12896,7 +13398,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -12924,7 +13426,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -12952,7 +13454,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -12980,7 +13482,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -13092,7 +13594,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -13204,7 +13706,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -13232,7 +13734,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-08"
   },
   {
@@ -13260,7 +13762,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -13404,7 +13906,7 @@
    ],
    "source_label": "Alertes e-mail",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -18985,14 +19487,47 @@
    "source_label": "Inria",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5992082050",
+   "title": "Ingénieur IA H/F",
+   "url": "https://www.adzuna.fr/details/5992082050?utm_medium=api&utm_source=b765adeb",
+   "org": "Jacky Perrenot",
+   "location": "Loir-et-Cher, Centre",
+   "department": "",
+   "contract": "CDI",
+   "description": "Le poste vos missions Au sein de notre DSI, nous recherchons un Ingénieur IA (H/F) pour concevoir et déployer des solutions d'intelligence artificielle (automatisation, IA générative, RPA) au service des métiers de notre Groupe Vos principales missions seront : - Concevoir, configurer, évaluer et intégrer des solutions d'IA adaptées aux besoins métier - Concevoir et déployer des workflows d'automatisation et des robots RPA pour supprimer les tâches manuelles répétitives - Implémenter des soluti…",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5992082050",
+   "score": 48,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [
+    "machine learning"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/details/5992081175?utm_medium=api&utm_source=b765adeb"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
    "source_id": "5990054631",
    "title": "Ingénieur Data Analyste – Études Cliniques & Dispositifs Médicaux F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5990054631?se=ZkVGi7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=D2E14EB7237BC1A50C7CD2E665668BA700818874",
+   "url": "https://www.adzuna.fr/land/ad/5990054631?se=jnPSFYHx8RGfa_juhnKznA&utm_medium=api&utm_source=b765adeb&v=D2E14EB7237BC1A50C7CD2E665668BA700818874",
    "org": "SYSNAV",
    "location": "Vernon, Evreux",
    "department": "",
@@ -19013,7 +19548,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -19041,7 +19576,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -19069,7 +19604,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -19096,7 +19631,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -19130,7 +19665,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -19163,7 +19698,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -19191,7 +19726,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -19654,7 +20189,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -21378,7 +21913,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -21406,7 +21941,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -21434,7 +21969,7 @@
    "source_label": "CNRS",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -21780,7 +22315,7 @@
    "source_label": "Inria",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -21986,20 +22521,20 @@
   },
   {
    "source": "adzuna",
-   "source_id": "5990714068",
-   "title": "Senior Data Analyst GEO: SEO & AI Traffic Insights",
-   "url": "https://www.adzuna.fr/details/5990714068?utm_medium=api&utm_source=b765adeb",
-   "org": "Elevate| Agence Data & Technologies Marketing",
-   "location": "Paris, Ile-de-France",
+   "source_id": "5991629148",
+   "title": "Business Data Analyst H/F 75 (Intérim)",
+   "url": "https://www.adzuna.fr/land/ad/5991629148?se=aCe8EYHx8RGcRJXzHLkxvg&utm_medium=api&utm_source=b765adeb&v=7DC81164A25991EAE472A826A44163863AA58577",
+   "org": "Michael Page",
+   "location": "1er Arrondissement, Paris",
    "department": "",
-   "contract": "CDI",
-   "description": "Elevate | Agence Data & Technologies Marketing recherche un Senior Data Analyst pour piloter la performance SEO et GEO, suivre le trafic issu des LLM et génératifs, et analyser les canaux d’acquisition et les contenus afin de transformer les analyses en recommandations pour la roadmap produit. Vous exploitez Data & Analytics (SQL, Databricks, Amplitude, GA) et partagez les insights avec les équipes produit et pays, tout en garantissant la qualité des données et l’alignement sur les objectifs J-…",
-   "published": "2026-12-05",
+   "contract": "CDD",
+   "description": "Notre client, groupe de référence dans le secteur du luxe et du retail, recherche un Business Analyst Data dans le cadre d'une mission d'intérim de 4 mois à pourvoir fin février. Rattaché à l'équipe Insights Clients au sein d'une direction Digital & Client Development, le Business Analyst Data aura pour missions principales : * Collaborer avec les équipes métiers (Retail, Merchandising, Marketing, etc.) afin de recueillir leurs besoins et réaliser des analyses de données clients pertinentes. * …",
+   "published": "2026-12-06",
    "deadline": null,
    "salary": "",
    "via": "",
    "extra": {},
-   "uid": "adzuna:5990714068",
+   "uid": "adzuna:5991629148",
    "score": 45,
    "fit": "lo",
    "category": "da",
@@ -22009,8 +22544,8 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -22037,7 +22572,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22065,7 +22600,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22093,7 +22628,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22121,7 +22656,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22149,7 +22684,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22177,6 +22712,34 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990714068",
+   "title": "Senior Data Analyst GEO: SEO & AI Traffic Insights",
+   "url": "https://www.adzuna.fr/details/5990714068?utm_medium=api&utm_source=b765adeb",
+   "org": "Elevate| Agence Data & Technologies Marketing",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "CDI",
+   "description": "Elevate | Agence Data & Technologies Marketing recherche un Senior Data Analyst pour piloter la performance SEO et GEO, suivre le trafic issu des LLM et génératifs, et analyser les canaux d’acquisition et les contenus afin de transformer les analyses en recommandations pour la roadmap produit. Vous exploitez Data & Analytics (SQL, Databricks, Amplitude, GA) et partagez les insights avec les équipes produit et pays, tout en garantissant la qualité des données et l’alignement sur les objectifs J-…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990714068",
+   "score": 45,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -22205,7 +22768,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22233,7 +22796,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22261,7 +22824,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -22289,7 +22852,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -22317,7 +22880,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -22345,14 +22908,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
    "source": "adzuna",
    "source_id": "5987478361",
    "title": "Marketing Data Analyst (F/H/X) H/F (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5987478361?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=C473283D82D82FC076FB0F149C1B69AF06A9B039",
+   "url": "https://www.adzuna.fr/land/ad/5987478361?se=AG82EoHx8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=C473283D82D82FC076FB0F149C1B69AF06A9B039",
    "org": "TAYLOR RIVER",
    "location": "Hauts-de-Seine, Ile-de-France",
    "department": "",
@@ -22373,7 +22936,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -22401,7 +22964,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -22429,7 +22992,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -22457,7 +23020,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -22517,34 +23080,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "source": "adzuna",
-   "source_id": "5986468851",
-   "title": "Consultant(e) expérimenté(e) Data Analyst - Power BI (F/H)",
-   "url": "https://www.adzuna.fr/details/5986468851?utm_medium=api&utm_source=b765adeb",
-   "org": "CGI",
-   "location": "Ile-de-France, France",
-   "department": "",
-   "contract": "CDD",
-   "description": "CGI France : CGI Business Consulting By playing this video you consent to Google/YouTube processing your data and using cookies – Learn more . Position Description: CGI Business Consulting, cabinet de conseil, éclaire les entreprises et les organisations dans leurs projets de transformation. Chaque jour, nos consultantes et consultants accompagnent nos clients dans leurs stratégies pour faire face aux mutations de leurs secteurs : nouveaux usages, performance des fonctions supports et opération…",
-   "published": "2026-12-02",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5986468851",
-   "score": 45,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [
-    "zone géographique"
-   ],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-03"
-  },
-  {
    "source": "email",
    "source_id": "d1500bf76b9a96f2",
    "title": "Data analyst (F/H)",
@@ -22569,7 +23104,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -22597,8 +23132,36 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-12"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5986468851",
+   "title": "Consultant(e) expérimenté(e) Data Analyst - Power BI (F/H)",
+   "url": "https://www.adzuna.fr/details/5986468851?utm_medium=api&utm_source=b765adeb",
+   "org": "CGI",
+   "location": "Ile-de-France, France",
+   "department": "",
+   "contract": "CDD",
+   "description": "CGI France : CGI Business Consulting By playing this video you consent to Google/YouTube processing your data and using cookies – Learn more . Position Description: CGI Business Consulting, cabinet de conseil, éclaire les entreprises et les organisations dans leurs projets de transformation. Chaque jour, nos consultantes et consultants accompagnent nos clients dans leurs stratégies pour faire face aux mutations de leurs secteurs : nouveaux usages, performance des fonctions supports et opération…",
+   "published": "2026-12-02",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5986468851",
+   "score": 45,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "adzuna",
@@ -22905,7 +23468,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -23016,7 +23579,7 @@
    ],
    "source_label": "Alertes e-mail",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-07"
   },
@@ -23044,7 +23607,7 @@
    ],
    "source_label": "Alertes e-mail",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -27064,7 +27627,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -27120,7 +27683,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -27153,7 +27716,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -27186,7 +27749,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -28468,7 +29031,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28560,6 +29123,141 @@
   },
   {
    "source": "adzuna",
+   "source_id": "5992079658",
+   "title": "Data et ML engineer (h/f)",
+   "url": "https://www.adzuna.fr/details/5992079658?utm_medium=api&utm_source=b765adeb",
+   "org": "Mailinblack",
+   "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
+   "department": "",
+   "contract": "CDI",
+   "description": "Objectif à atteindre Avec un volume annuel de plus de 5 milliards d’e-mails à analyser, Mailinblack cherche à consolider son équipe data en recrutant un ingénieur. Ce profil fera le lien entre notre infrastructure Big Data et les modèles visant à renforcer notre capacité de détection des menaces. L'équipe Vous travaillez au quotidien avec l'ensemble de la R&D : data scientists, développeurs, DevOps et product owners. Vos missions et responsabilités Construire des pipelines fiables, performants …",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5992079658",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991925722",
+   "title": "Ingénieur Data Science & Simulation Industrielle F/H",
+   "url": "https://www.adzuna.fr/details/5991925722?utm_medium=api&utm_source=b765adeb",
+   "org": "Orano",
+   "location": "La Hague, Manche",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Contribuer à relever les défis actuels et futurs pour préserver notre monde et construire celui de demain tout en prenant soin de la santé de chacun, c'est stimulant pour vous. Pour nous aussi. En rejoignant le groupe Orano, acteur international de référence dans le nucléaire, vous êtes au bon endroit. Chaque jour nous nous mobilisons pour produire une énergie bas carbone efficace, pour lutter contre le réchauffement climatique, pour trouver des solutions économes en ressources naturelles et pa…",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991925722",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "42ff541f502eba69",
+   "title": "AI Engineer / Scientist confirmé F/H",
+   "url": "https://www.linkedin.com/comm/jobs/view/4437061514/?trackingId=ET46eEJ2s%2B6pFiEbkE7kJQ%3D%3D&refId=2ugMGTAFyFm6sbCzU8wapw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BGn32sGJfQ9%2B%2BmfezLNVUMw%3D%3D&midToken=AQEISyqAMf6QBg&midSig=1Fhg4SRjhIUYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4437061514_ssid_1639218493_fmid_bbso98~mxbscp6t~t2_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4437061514_ssid_1639218493_fmid_bbso98~mxbscp6t~t2_crv_7-null-bbso98~mxbscp6t~t2-null-null&eid=bbso98-mxbscp6t-t2&otpToken=NjlhNjM5MGNjOTQyYWNlOTE5N2QwODRjYzk3YTI3ZjAyYjRmNjgyYTc2OGRhYzRmMmU0MDYwY2ZjOTUzNDAzZWIxZWE4ZDUxMjZmNDc3MWUyMzZkYTgwZDBiN2ViYzQzOGU4ZjdhYWVkYTI5MWZiZWI1NDU2YWZhYjI3MjE5NmI3YWViZGI4ODA5MmEzOSwyLDE%3D",
+   "org": "Deloitte",
+   "location": "La Défense (Hybrid)",
+   "department": "",
+   "contract": "",
+   "description": "Deloitte · La Défense (Hybrid) · 1 connection",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:42ff541f502eba69",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-11-15"
+  },
+  {
+   "source": "email",
+   "source_id": "f2355f0eeeabca52",
+   "title": "Data Scientist",
+   "url": "https://www.linkedin.com/comm/jobs/view/4497570697/?trackingId=Inv1xmny0jAVxzQTiqrPcA%3D%3D&refId=nHMSsdyKvwgtVtiMpi4NqQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BQtz9RM3eT0CoQUHyzAZJog%3D%3D&midToken=AQEISyqAMf6QBg&midSig=228ElkX1XAUYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4497570697_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4497570697_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5-null-bbso98~mxbwn0fk~2h-null-null&eid=bbso98-mxbwn0fk-2h&otpToken=ZGJlYWYxNmM5YWYzNDg0NzUzMTk4Y2JlM2ZlZjg4NmNiYTU4NmM0MGE1NWZjYjJlMTUxNjIyOWRiNjUwNjg5OGI3MDdiN2MzMDFmYTFlYTJiMGM5NTAxNTE2ZDc3MDQxMGIxODkxNTVjYWJiMjJjZmFhZDBkZjYwOWE5NWMxYmY0Mzc4MGRiYzYxYWI4YywyLDE%3D",
+   "org": "Dexian",
+   "location": "Greater Toronto Area, Canada (Hybrid)",
+   "department": "",
+   "contract": "",
+   "description": "Dexian · Greater Toronto Area, Canada (Hybrid) · CA$35-CA$45 / hour · Actively recruiting · Easy Apply",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:f2355f0eeeabca52",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991340623",
+   "title": "Ingénieur Data / Analyst (NANTES) - H/F",
+   "url": "https://www.adzuna.fr/details/5991340623?utm_medium=api&utm_source=b765adeb",
+   "org": "Atol Conseils Et Developpements",
+   "location": "Loire-Atlantique, Pays de la Loire",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Nous recherchons un Ingénieur Data / Analyst , sur Nantes , pour une intervention sur projet long terme (2 an minimum). En lien distant mais quotidien avec notre équipe interne DATA d'ATOL CD de Dijon, vous intervenez directement auprès de notre client Ministériel dans leur pôle de développement sur site dans le domaine des données de la diplomatie française. Vous intervenez sur site de Nantes pour développer des rapports à la demande des équipes métier. Vous intervenez dans un contexte varié a…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991340623",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/details/5989051262?utm_medium=api&utm_source=b765adeb"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
    "source_id": "5990733577",
    "title": "Data Engineer (H/F)",
    "url": "https://www.adzuna.fr/details/5990733577?utm_medium=api&utm_source=b765adeb",
@@ -28581,7 +29279,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28607,8 +29305,34 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991329902",
+   "title": "Senior Data Scientist",
+   "url": "https://www.adzuna.fr/details/5991329902?utm_medium=api&utm_source=b765adeb",
+   "org": "Entrust",
+   "location": "France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Join us at Entrust At Entrust, we’re shaping the future of identity centric security solutions. From our comprehensive portfolio of solutions to our flexible, global workplace, we empower careers, foster collaboration, and build solutions that help keep the world moving safely. Entrust's values are a cornerstone of who we are, our future business growth and how our people grow through it. We model our values by demonstrating that Customer Trust Is Earned , moving with purpose because Speed Is I…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991329902",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -28638,8 +29362,96 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991073931",
+   "title": "Data engineer (H/F)",
+   "url": "https://www.adzuna.fr/details/5991073931?utm_medium=api&utm_source=b765adeb",
+   "org": "AMILTONE",
+   "location": "Nord, Hauts-De-France",
+   "department": "",
+   "contract": "CDD",
+   "description": "nous ? Nous sommes passionnés par les nouvelles technologies, et vous ? Rejoindre Amiltone, c'est intégrer des équipes dynamiques et soudées dans le cadre de projets novateurs et ambitieux. Nous relevons les challenges techniques de nos clients et les accompagnons dans leur transformation digitale. Pourquoi choisir Amiltone ? Amiltone, plus qu'une entreprise, un état d'esprit ! Notre objectif ? Votre épanouissement professionnel ! Nous avons à cœur de : Vous accompagner au mieux au travers d'un…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991073931",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/details/5989600901?utm_medium=api&utm_source=b765adeb"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990509367",
+   "title": "Data Scientist (H/F)",
+   "url": "https://www.adzuna.fr/details/5990509367?utm_medium=api&utm_source=b765adeb",
+   "org": "Direct Emploi",
+   "location": "1er-Arrondissement, Lyon",
+   "department": "",
+   "contract": "",
+   "description": "Description du poste : Rejoignez une équipe engagée dans l'amélioration continue des chaînes communicantes et la valorisation des données pour optimiser leur exploitation. Vous interviendrez sur des sujets à fort impact, mêlant performance, supervision et innovation. Vos missions principales : - Analyser le fonctionnement des chaînes communicantes - Modéliser leur comportement nominal - Développer des outils de supervision en temps réel et de détection automatique d'anomalies - Encadrer des Dat…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990509367",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990509195",
+   "title": "Data scientist (H/F)",
+   "url": "https://www.adzuna.fr/details/5990509195?utm_medium=api&utm_source=b765adeb",
+   "org": "jobPosting",
+   "location": "1er-Arrondissement, Lyon",
+   "department": "",
+   "contract": "",
+   "description": "Entreprise : Qui sommes-nous ? Nous sommes passionnés par les nouvelles technologies, et vous ? Rejoindre Amiltone, c'est intégrer des équipes dynamiques et soudées dans le cadre de projets novateurs et ambitieux. Nous relevons les challenges techniques de nos clients et les accompagnons dans leur transformation digitale. Pourquoi choisir Amiltone ? Amiltone, plus qu'une entreprise, un état d'esprit ! Notre objectif ? Votre épanouissement professionnel ! Nous avons à cœur de : Vous accompagner …",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990509195",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/details/5989052091?utm_medium=api&utm_source=b765adeb"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -28664,7 +29476,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28690,14 +29502,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
    "source_id": "5990054611",
    "title": "Data Scientist F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5990054611?se=-NZsjLfw8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=52E436686EF22DECA5E59B1C360CE8C5FA9F1584",
+   "url": "https://www.adzuna.fr/land/ad/5990054611?se=OOBoE4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=b765adeb&v=52E436686EF22DECA5E59B1C360CE8C5FA9F1584",
    "org": "VYV 3",
    "location": "Maine-et-Loire, Pays de la Loire",
    "department": "",
@@ -28716,8 +29528,60 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991344523",
+   "title": "Ingénieur DATA SIG H/F",
+   "url": "https://www.adzuna.fr/details/5991344523?utm_medium=api&utm_source=b765adeb",
+   "org": "Magellium Artal Group",
+   "location": "La Garenne-Colombes, Nanterre",
+   "department": "",
+   "contract": "temps plein",
+   "description": "À propos de Magellium Artal Group Magellium (Groupe Artal), avec ses 300 collaborateurs, est un acteur indépendant et majeur, spécialisé en géographie numérique, de la valorisation du pixel jusqu’au traitement de la donnée géographique, au sein du SI de ses clients. Magellium accompagne ainsi ses clients avec une offre à 360° couvrant recherche, conseil, AMOA, intégration et maintenance sur les segments image, vidéo, drone, SIG, cartographie et Géointelligence en promouvant la maîtrise des tech…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991344523",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991320740",
+   "title": "Ingénieur data editor (H/F)",
+   "url": "https://www.adzuna.fr/details/5991320740?utm_medium=api&utm_source=b765adeb",
+   "org": "CNRS",
+   "location": "Aubervilliers, Saint-Denis",
+   "department": "",
+   "contract": "CDD",
+   "description": "Vos missions en quelques mots Missions : L’ingénieur.e data editor collabore à la gestion, au traitement et à l’ouverture des données numériques associées aux revues produites au sein du service de soutien à l’édition scientifique ouverte de l’unité et au-delà. Il.elle élabore et met en œuvre la politique de données de ces revues. Activités : • Accompagner les chercheurs dans la mise en place de solutions techniques adaptées à la gestion, au traitement et à l’ouverture de leurs données numériqu…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991320740",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -28746,7 +29610,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28772,7 +29636,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28798,7 +29662,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28824,7 +29688,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28850,60 +29714,8 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-11"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5989051262",
-   "title": "Ingénieur data / analyst (nantes) - h/f",
-   "url": "https://www.adzuna.fr/details/5989051262?utm_medium=api&utm_source=b765adeb",
-   "org": "ATOL CONSEILS ET DEVELOPPEMENTS",
-   "location": "Loire-Atlantique, Pays de la Loire",
-   "department": "",
-   "contract": "CDI",
-   "description": "Description entreprise : Atol Conseils et Développements conçoit et développe des applications web et mobile au profit d’acteurs majeurs des secteurs publics et privés en France. Entreprise dynamique, nous avons connu ces cinq dernières années une solide croissance en passant de 120 à 270 collaborateurs, tout en nous appuyant sur des valeurs importantes comme le développement durable, l’autonomie, la collaboration et l'excellence technique. Description du poste : Nous recherchons un Ingénieur D…",
-   "published": "2026-12-04",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5989051262",
-   "score": 40,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5989931892",
-   "title": "Data Scientist IA générative et ML",
-   "url": "https://www.adzuna.fr/details/5989931892?utm_medium=api&utm_source=b765adeb",
-   "org": "",
-   "location": "Oise, Hauts-De-France",
-   "department": "",
-   "contract": "CDI temps plein",
-   "description": "ODD Europe accompagne des entreprises tech, industrielles et financières dans la construction de leurs équipes techniques : data, IA, software engineering et finance quantitative. Nous travaillons sur des postes exigeants, avec peu de candidats présentés et un accompagnement de bout en bout, du premier échange jusqu'à l'offre signée. Poste en CDI au sein d'un cabinet de conseil spécialisé en data. Entreprise à taille humaine qui accompagne de grands groupes industriels dans l'acquisition, le tr…",
-   "published": "2026-12-04",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5989931892",
-   "score": 40,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
@@ -28928,7 +29740,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -28954,33 +29766,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5989600901",
-   "title": "Data engineer (H/F)",
-   "url": "https://www.adzuna.fr/details/5989600901?utm_medium=api&utm_source=b765adeb",
-   "org": "Amiltone",
-   "location": "Nord, Hauts-De-France",
-   "department": "",
-   "contract": "CDI temps plein",
-   "description": "Vos missions ? Intégré(e) à nos équipes ou chez nos clients, vous contribuez à développer et valoriser l'ensemble des données en résolvant des problématiques business concrètes via les technologies liées à la Data A ce titre, vos missions seront les suivantes : - Concevoir et mettre en place des architectures de données en choisissant les technologies adaptées aux besoins. - Gestion des bases de données en garantissant la performance et la scalabilité des solutions de stockage. - Analyser et ex…",
-   "published": "2026-12-04",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5989600901",
-   "score": 40,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -29006,40 +29792,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5989052091",
-   "title": "Data Scientist (H/F)",
-   "url": "https://www.adzuna.fr/details/5989052091?utm_medium=api&utm_source=b765adeb",
-   "org": "jobPosting",
-   "location": "1er-Arrondissement, Lyon",
-   "department": "",
-   "contract": "",
-   "description": "Entreprise : Depuis sa création, KLANIK s'est donnée pour mission de conjuguer expertise technologique et authenticité. Ce pari audacieux, né à Marseille en 2011, en France, s'est transformé en une aventure internationale qui compte aujourd'hui plus de 800 collaborateurs, des implantations dans 10 pays et des filiales innovantes. Nous rejoignons en 2026 le groupe ALTEN, acteur mondial de l'ingénierie et des services numériques. Notre rôle : recruter les meilleurs talents & les connecter à nos c…",
-   "published": "2026-12-04",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5989052091",
-   "score": 40,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
    "source_id": "5988718950",
    "title": "Data Scientist H/F direction des Risques Emergents F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5988718950?se=qhTbiLfw8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=2F1503BA9F5525348202455A5E26C7531CA2E979",
+   "url": "https://www.adzuna.fr/land/ad/5988718950?se=OOBoE4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=b765adeb&v=2F1503BA9F5525348202455A5E26C7531CA2E979",
    "org": "BESSE",
    "location": "Mansle, Confolens",
    "department": "",
@@ -29058,40 +29818,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5989816119",
-   "title": "Ingénieur data editor (H/F)",
-   "url": "https://www.adzuna.fr/details/5989816119?utm_medium=api&utm_source=b765adeb",
-   "org": "Choisir le Service Public",
-   "location": "Aubervilliers, Saint-Denis",
-   "department": "",
-   "contract": "CDD",
-   "description": "Informations générales Organisme de rattachement CNRS Référence UAR2028-CAMOLO-018 Date de début de diffusion 02/12/2026 Date de parution 03/12/2026 Date de fin de diffusion 23/12/2026 Intitulé long de l'offre Ingénieur data editor (H/F) Date limite de candidature 23/12/2026 Nature du contrat CDD d'1 an Versant Fonction Publique de l'Etat Catégorie Catégorie A (cadre) Nature de l'emploi Emploi ouvert uniquement aux contractuels Domaine / Métier Lecture publique et Documentation - Documentaliste…",
-   "published": "2026-12-04",
-   "deadline": null,
-   "salary": "2 571 €",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5989816119",
-   "score": 40,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
    "source_id": "5989743515",
    "title": "Ingénieur Data (h/f) (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5989743515?se=ZkVGi7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=C86B5309A8CB5DAAB267D964562D49FB4A1C9135",
+   "url": "https://www.adzuna.fr/land/ad/5989743515?se=jnPSFYHx8RGfa_juhnKznA&utm_medium=api&utm_source=b765adeb&v=C86B5309A8CB5DAAB267D964562D49FB4A1C9135",
    "org": "LHH",
    "location": "Locminé, Pontivy",
    "department": "",
@@ -29110,7 +29844,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -29136,7 +29870,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29162,6 +29896,58 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5989931892",
+   "title": "Data Scientist IA générative et ML",
+   "url": "https://www.adzuna.fr/details/5989931892?utm_medium=api&utm_source=b765adeb",
+   "org": "",
+   "location": "Oise, Hauts-De-France",
+   "department": "",
+   "contract": "CDI temps plein",
+   "description": "ODD Europe accompagne des entreprises tech, industrielles et financières dans la construction de leurs équipes techniques : data, IA, software engineering et finance quantitative. Nous travaillons sur des postes exigeants, avec peu de candidats présentés et un accompagnement de bout en bout, du premier échange jusqu'à l'offre signée. Poste en CDI au sein d'un cabinet de conseil spécialisé en data. Entreprise à taille humaine qui accompagne de grands groupes industriels dans l'acquisition, le tr…",
+   "published": "2026-12-04",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5989931892",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5989816119",
+   "title": "Ingénieur data editor (H/F)",
+   "url": "https://www.adzuna.fr/details/5989816119?utm_medium=api&utm_source=b765adeb",
+   "org": "Choisir le Service Public",
+   "location": "Aubervilliers, Saint-Denis",
+   "department": "",
+   "contract": "CDD",
+   "description": "Informations générales Organisme de rattachement CNRS Référence UAR2028-CAMOLO-018 Date de début de diffusion 02/12/2026 Date de parution 03/12/2026 Date de fin de diffusion 23/12/2026 Intitulé long de l'offre Ingénieur data editor (H/F) Date limite de candidature 23/12/2026 Nature du contrat CDD d'1 an Versant Fonction Publique de l'Etat Catégorie Catégorie A (cadre) Nature de l'emploi Emploi ouvert uniquement aux contractuels Domaine / Métier Lecture publique et Documentation - Documentaliste…",
+   "published": "2026-12-04",
+   "deadline": null,
+   "salary": "2 571 €",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5989816119",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -29460,7 +30246,7 @@
    "source": "adzuna",
    "source_id": "5987521426",
    "title": "CDI - Data Engineer (F/H)",
-   "url": "https://www.adzuna.fr/details/5987521426?utm_medium=api&utm_source=b765adeb",
+   "url": "https://www.adzuna.fr/land/ad/5987521426?se=OOBoE4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=b765adeb&v=478756C1F23B87D69B03CA0305B370BCBF4F1AD3",
    "org": "ArianeGroup",
    "location": "Le Haillan, Bordeaux",
    "department": "",
@@ -29479,7 +30265,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29505,7 +30291,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29531,7 +30317,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29557,7 +30343,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29583,7 +30369,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29609,14 +30395,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
    "source": "adzuna",
    "source_id": "5988554073",
    "title": "Ingénieur Data (h/f)",
-   "url": "https://www.adzuna.fr/details/5988554073?utm_medium=api&utm_source=b765adeb",
+   "url": "https://www.adzuna.fr/land/ad/5988554073?se=jnPSFYHx8RGfa_juhnKznA&utm_medium=api&utm_source=b765adeb&v=63712912DBA44E3F53A23E36B736ADC58B9FC80D",
    "org": "LHH Recruitment Solutions",
    "location": "Locminé, Pontivy",
    "department": "",
@@ -29635,7 +30421,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -29661,14 +30447,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
    "source": "adzuna",
    "source_id": "5986847461",
    "title": "Data Engineer H/F (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5986847461?se=ZkVGi7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=D058C5C87C5F8A3B989DAB92D434DBC575027E7A",
+   "url": "https://www.adzuna.fr/land/ad/5986847461?se=jnPSFYHx8RGfa_juhnKznA&utm_medium=api&utm_source=b765adeb&v=D058C5C87C5F8A3B989DAB92D434DBC575027E7A",
    "org": "Plus que pro",
    "location": "Bas-Rhin, Grand-Est",
    "department": "",
@@ -29687,7 +30473,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -29713,7 +30499,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -29744,7 +30530,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29770,7 +30556,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29796,7 +30582,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -29910,35 +30696,9 @@
   },
   {
    "source": "adzuna",
-   "source_id": "5986429526",
-   "title": "Data Engineer F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5986429526?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=93CF683AD3EA35B5FBF610E4F5D4277A246006AA",
-   "org": "AUDENSIEL",
-   "location": "Bas-Rhin, Grand-Est",
-   "department": "",
-   "contract": "CDI",
-   "description": "Audensiel, c'est une société de conseil spécialisée dans la transformation digitale. Notre objectif ? Apporter des solutions sur mesure, adaptées aux besoins spécifiques de chaque client. Avec plus de 2500 collaborateurs et 150 clients, Audensiel est présent sur l'ensemble du territoire, ainsi qu'a l'international, avec plus de 150 clients accompagnés à ce jour. Avec une croissance moyenne de plus de 20% depuis plus de 4 ans, saura trouver LA mission qui vous correspond ! Votre mission : Dans l…",
-   "published": "2026-12-02",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5986429526",
-   "score": 40,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "adzuna",
    "source_id": "5986058703",
    "title": "Ingénieur Data F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5986058703?se=ZkVGi7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=DB8D7A8906657C93B237C0D79080C1B36E938073",
+   "url": "https://www.adzuna.fr/land/ad/5986058703?se=jnPSFYHx8RGfa_juhnKznA&utm_medium=api&utm_source=b765adeb&v=DB8D7A8906657C93B237C0D79080C1B36E938073",
    "org": "Groupama Supports et Services",
    "location": "Castelnau-le-Lez, Montpellier",
    "department": "",
@@ -29957,14 +30717,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
    "source": "adzuna",
    "source_id": "5986429493",
    "title": "Data scientist F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5986429493?se=3PfOjrfw8RGsw-lkVLwq9w&utm_medium=api&utm_source=b765adeb&v=1D8A34D48CDAB29C961B587D4E40D6E4D7FBC992",
+   "url": "https://www.adzuna.fr/land/ad/5986429493?se=wgtdGYHx8RGlo5GB12f8tg&utm_medium=api&utm_source=b765adeb&v=1D8A34D48CDAB29C961B587D4E40D6E4D7FBC992",
    "org": "VOSSLOH SWITCH SYSTEMS",
    "location": "Rueil-Malmaison, Nanterre",
    "department": "",
@@ -29983,7 +30743,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -30009,19 +30769,19 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
    "source": "adzuna",
    "source_id": "5985423120",
    "title": "Senior ai engineer f/h (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5985423120?se=3PfOjrfw8RGsw-lkVLwq9w&utm_medium=api&utm_source=b765adeb&v=43D38DA5F2B4F29807645691AE4A880C96FAA7D2",
+   "url": "https://www.adzuna.fr/land/ad/5985423120?se=wgtdGYHx8RGlo5GB12f8tg&utm_medium=api&utm_source=b765adeb&v=43D38DA5F2B4F29807645691AE4A880C96FAA7D2",
    "org": "EDF",
    "location": "Rhône, Auvergne-Rhône-Alpes",
    "department": "",
    "contract": "CDI",
-   "description": "EDF Entreprises, la marque de tous les entrepreneurs. Les offres et services d'EDF Entreprises, fournisseur d'électricité et de gaz naturel pour les entreprises et les professionnels. EDF Entreprises accompagne ses clients vers plus de performance énergétique et partage son expertise sur les techniques performantes pourvoyeuses d’économies d’énergie ou sur les solutions innovantes de maîtrise des consommations. Découvrez des services sur-mesure sur www.edfentreprises.fr, ainsi qu’un espace clie…",
+   "description": "Cyclife Digital Solutions (www.cyclife-ds.com), filiale de Cyclife (groupe EDF), est spécialisée dans les technologies numériques, la transformation digitale et l'amélioration de la performance des organisations. Au sein de notre Business Unit Transformation Digitale, nous accompagnons les acteurs de l'industrie, et particulièrement de la filière nucléaire, dans leurs projets de transformation des organisations, d'excellence opérationnelle, de digitalisation des processus et de conduite du chan…",
    "published": "2026-12-02",
    "deadline": null,
    "salary": "",
@@ -30035,7 +30795,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -30061,7 +30821,7 @@
    "source_label": "CNRS",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -30092,7 +30852,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -30118,7 +30878,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -30144,7 +30904,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -30170,6 +30930,32 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5986429526",
+   "title": "Data Engineer F/H (CDI)",
+   "url": "https://www.adzuna.fr/land/ad/5986429526?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=93CF683AD3EA35B5FBF610E4F5D4277A246006AA",
+   "org": "AUDENSIEL",
+   "location": "Bas-Rhin, Grand-Est",
+   "department": "",
+   "contract": "CDI",
+   "description": "Audensiel, c'est une société de conseil spécialisée dans la transformation digitale. Notre objectif ? Apporter des solutions sur mesure, adaptées aux besoins spécifiques de chaque client. Avec plus de 2500 collaborateurs et 150 clients, Audensiel est présent sur l'ensemble du territoire, ainsi qu'a l'international, avec plus de 150 clients accompagnés à ce jour. Avec une croissance moyenne de plus de 20% depuis plus de 4 ans, saura trouver LA mission qui vous correspond ! Votre mission : Dans l…",
+   "published": "2026-12-02",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5986429526",
+   "score": 40,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-03"
   },
@@ -30435,7 +31221,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -30461,7 +31247,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -30830,7 +31616,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -30856,7 +31642,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -31124,11 +31910,11 @@
     },
     {
      "source": "adzuna",
-     "url": "https://www.adzuna.fr/details/5984212008?utm_medium=api&utm_source=b765adeb"
+     "url": "https://www.adzuna.fr/land/ad/5984212008?se=jnPSFYHx8RGfa_juhnKznA&utm_medium=api&utm_source=b765adeb&v=64BF6E2FE7769E28D5B7252978E746E3A678F0B8"
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -31154,7 +31940,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -31180,7 +31966,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -31206,7 +31992,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -31232,7 +32018,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -31470,7 +32256,7 @@
    "reasons": [],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-29"
   },
@@ -31496,7 +32282,7 @@
    "reasons": [],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -31522,7 +32308,7 @@
    "reasons": [],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -31548,7 +32334,7 @@
    "reasons": [],
    "source_label": "Alertes e-mail",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-08"
   },
@@ -31574,7 +32360,7 @@
    "reasons": [],
    "source_label": "Alertes e-mail",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -37688,32 +38474,6 @@
   },
   {
    "source": "email",
-   "source_id": "42ff541f502eba69",
-   "title": "AI Engineer / Scientist confirmé F/H",
-   "url": "https://www.linkedin.com/comm/jobs/view/4437061514/?trackingId=wRN1s9EYS60SGVRQp8Umfg%3D%3D&refId=U9jCeOVLyisCXVUVtejuyw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BDbDNgYPdSga6HkZ9b4MfAQ%3D%3D&midToken=AQEISyqAMf6QBg&midSig=3Q3By7KzMAqcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4437061514_ssid_1639218493_fmid_bbso98~mwggy9r0~l_crv_3&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4437061514_ssid_1639218493_fmid_bbso98~mwggy9r0~l_crv_3-null-bbso98~mwggy9r0~l-null-null&eid=bbso98-mwggy9r0-l&otpToken=NDI5YmFkNDQyZGQ4ZTYwZjJmOTQwNmQ1NmE1YjFhOWE4MjY3OTYwMTg0ODliZDE5OWU2M2Q3ZDVkZDczMDQzNmE2NDM5MTEwZTExYzJjYzg0OTRjOWI5NzBiOGY5MDExNzA3MzFjYTk0OGU3MDkyMTc2OGQ2MzI0MmE1MGE5NzIyMTk5YThlYjE5ZjE1ZCwyLDE%3D",
-   "org": "Deloitte",
-   "location": "La Défense (Hybrid)",
-   "department": "",
-   "contract": "",
-   "description": "Deloitte · La Défense (Hybrid) · 1 connection",
-   "published": "2026-11-14",
-   "deadline": null,
-   "salary": "",
-   "via": "LinkedIn",
-   "extra": {},
-   "uid": "email:42ff541f502eba69",
-   "score": 40,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [],
-   "source_label": "Alertes e-mail",
-   "also_on": [],
-   "active": false,
-   "last_seen": "2026-11-21",
-   "first_seen": "2026-11-15"
-  },
-  {
-   "source": "email",
    "source_id": "589c13fe22d06027",
    "title": "IA Engineer / Data Scientist – Générative AI (H/F)",
    "url": "https://www.linkedin.com/comm/jobs/view/4490737663/?trackingId=z0EjgXmZrunndhxjqzPI2A%3D%3D&refId=U9jCeOVLyisCXVUVtejuyw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BDbDNgYPdSga6HkZ9b4MfAQ%3D%3D&midToken=AQEISyqAMf6QBg&midSig=3Q3By7KzMAqcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4490737663_ssid_1639218493_fmid_bbso98~mwggy9r0~l_crv_3&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4490737663_ssid_1639218493_fmid_bbso98~mwggy9r0~l_crv_3-null-bbso98~mwggy9r0~l-null-null&eid=bbso98-mwggy9r0-l&otpToken=NDI5YmFkNDQyZGQ4ZTYwZjJmOTQwNmQ1NmE1YjFhOWE4MjY3OTYwMTg0ODliZDE5OWU2M2Q3ZDVkZDczMDQzNmE2NDM5MTEwZTExYzJjYzg0OTRjOWI5NzBiOGY5MDExNzA3MzFjYTk0OGU3MDkyMTc2OGQ2MzI0MmE1MGE5NzIyMTk5YThlYjE5ZjE1ZCwyLDE%3D",
@@ -42924,7 +43684,7 @@
    "source_label": "Inria",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-26"
   },
   {
@@ -42952,7 +43712,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -43008,7 +43768,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43127,20 +43887,20 @@
   },
   {
    "source": "adzuna",
-   "source_id": "5991124735",
-   "title": "Data Analyst SQL BigQuery Senior (H/F)",
-   "url": "https://www.adzuna.fr/details/5991124735?utm_medium=api&utm_source=b765adeb",
-   "org": "DGTL Performance",
+   "source_id": "5991925461",
+   "title": "Data Analyst (F/H)",
+   "url": "https://www.adzuna.fr/details/5991925461?utm_medium=api&utm_source=b765adeb",
+   "org": "Carrefour",
    "location": "Massy, Palaiseau",
    "department": "",
    "contract": "CDI temps plein",
-   "description": "Dans le secteur de la grande distribution, un acteur majeur recherche un Data Analyst senior pour optimiser les engagements promotionnels grâce à un outil interne de recommandation de stocks. Le processus promotionnel constitue un levier de performance commerciale majeur. Afin d'optimiser la disponibilité produit tout en maîtrisant les niveaux de stock, l'outil interne calcule et recommande les engagements de stocks, à la maille fine magasin et produit, à prévoir sur les catalogues promotionnel…",
-   "published": "2026-12-05",
+   "description": "Data Analyst (F/H) Vous êtes analytique, curieux et avez à cœur d'optimiser les décisions grâce aux données ? En tant que Data Analyst (F/H), vous êtes le garant de la transformation des données brutes en outils décisionnels pour la Supply Chain. Vos missions : Analyse des besoins : Conduire des interviews d'interlocuteurs clés, recueillir les exigences opérationnelles et collecter les retours pour faire évoluer continuellement les tableaux de bord. Conception et restitution : Développer des ra…",
+   "published": "2026-12-06",
    "deadline": null,
-   "salary": "",
+   "salary": "39 858 – 45 155 €",
    "via": "",
    "extra": {},
-   "uid": "adzuna:5991124735",
+   "uid": "adzuna:5991925461",
    "score": 35,
    "fit": "lo",
    "category": "da",
@@ -43148,8 +43908,204 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991629504",
+   "title": "Data Analyst BI & Gouvernance H/F (CDI)",
+   "url": "https://www.adzuna.fr/land/ad/5991629504?se=aCe8EYHx8RGcRJXzHLkxvg&utm_medium=api&utm_source=b765adeb&v=5B001C582661EE01E5B79FC994EEB7D74B8EB2ED",
+   "org": "Michael Page",
+   "location": "Brest-L'Hermitage-Gouesnou, Brest",
+   "department": "",
+   "contract": "CDI",
+   "description": "Notre client est un groupe familial breton spécialisé dans le négoce de matériaux de construction et les solutions pour l'habitat. Dans le cadre de sa transformation digitale et du développement de sa culture data, il renforce ses équipes afin de mieux valoriser ses données et accompagner les métiers dans leurs prises de décision.Basé à Brest, il recherche un·e Data Analyst BI & Gouvernance H/F capable de faire le lien entre les enjeux opérationnels et les outils décisionnels. En tant que Data …",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991629504",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "67d97bfe3ff63f00",
+   "title": "Data Analyst SQL BigQuery Senior (H/F)",
+   "url": "https://www.linkedin.com/comm/jobs/view/4498840315/?trackingId=P7FfUJTV9v6TaJLNIe60Kw%3D%3D&refId=sxi8MfmJGPuVNCwNLqx71A%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BcN6vr5iDTjCN8kbqnyNp2g%3D%3D&midToken=AQEISyqAMf6QBg&midSig=399-wae7dYUIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4498840315_ssid_1726638067_fmid_bbso98~mxbjs1bk~3p_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4498840315_ssid_1726638067_fmid_bbso98~mxbjs1bk~3p_crv_7-null-bbso98~mxbjs1bk~3p-null-null&eid=bbso98-mxbjs1bk-3p&otpToken=NDc2Y2QyODg2OGJmZGRiZDM5YTkzNjlhMTIwNDMwNmQ1M2U1NjljNDEwYjJlZGE1NGZjOGNkZGY0MTVlMmFmNzk4ODY3MmRlOTQ4OTFkZjAyYTk5Y2YwNDkxOGVjYzNiMTNhZjE3ZTMyZTU1MTQzZDQyMjNmODkzNWU4MDRiZWMyNTg3NzQ4YjIyY2M1OSwyLDE%3D",
+   "org": "DGTL Performance",
+   "location": "Massy (Remote)",
+   "department": "",
+   "contract": "",
+   "description": "DGTL Performance · Massy (Remote) · €35K-€40K / year",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "€35K-€40K / year",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:67d97bfe3ff63f00",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/details/5991124735?utm_medium=api&utm_source=b765adeb"
+    },
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/details/5991073689?utm_medium=api&utm_source=b765adeb"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "989965dbc9325d0e",
+   "title": "Data Analyst",
+   "url": "https://www.linkedin.com/comm/jobs/view/4498817559/?trackingId=MSD7uCw8y%2BcKqeGQHmnIhg%3D%3D&refId=nHMSsdyKvwgtVtiMpi4NqQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BQtz9RM3eT0CoQUHyzAZJog%3D%3D&midToken=AQEISyqAMf6QBg&midSig=228ElkX1XAUYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4498817559_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4498817559_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5-null-bbso98~mxbwn0fk~2h-null-null&eid=bbso98-mxbwn0fk-2h&otpToken=ZGJlYWYxNmM5YWYzNDg0NzUzMTk4Y2JlM2ZlZjg4NmNiYTU4NmM0MGE1NWZjYjJlMTUxNjIyOWRiNjUwNjg5OGI3MDdiN2MzMDFmYTFlYTJiMGM5NTAxNTE2ZDc3MDQxMGIxODkxNTVjYWJiMjJjZmFhZDBkZjYwOWE5NWMxYmY0Mzc4MGRiYzYxYWI4YywyLDE%3D",
+   "org": "Actalent",
+   "location": "Montreal, QC (On-site)",
+   "department": "",
+   "contract": "",
+   "description": "Actalent · Montreal, QC (On-site) · CA$35-CA$50 / hour · Actively recruiting",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:989965dbc9325d0e",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "a74765f776b836ae",
+   "title": "Data Analyst",
+   "url": "https://www.linkedin.com/comm/jobs/view/4496145251/?trackingId=fp2rXzJJciKvAioBkI97dQ%3D%3D&refId=nHMSsdyKvwgtVtiMpi4NqQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BQtz9RM3eT0CoQUHyzAZJog%3D%3D&midToken=AQEISyqAMf6QBg&midSig=228ElkX1XAUYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4496145251_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4496145251_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5-null-bbso98~mxbwn0fk~2h-null-null&eid=bbso98-mxbwn0fk-2h&otpToken=ZGJlYWYxNmM5YWYzNDg0NzUzMTk4Y2JlM2ZlZjg4NmNiYTU4NmM0MGE1NWZjYjJlMTUxNjIyOWRiNjUwNjg5OGI3MDdiN2MzMDFmYTFlYTJiMGM5NTAxNTE2ZDc3MDQxMGIxODkxNTVjYWJiMjJjZmFhZDBkZjYwOWE5NWMxYmY0Mzc4MGRiYzYxYWI4YywyLDE%3D",
+   "org": "Global Technical Talent, an Inc. 5000 Company",
+   "location": "Toronto, ON (On-site)",
+   "department": "",
+   "contract": "",
+   "description": "Global Technical Talent, an Inc. 5000 Company · Toronto, ON (On-site) · Actively recruiting · Easy Apply",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:a74765f776b836ae",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "email",
+   "source_id": "1268e7b7c2b92270",
+   "title": "Business Intelligence Analyst",
+   "url": "https://www.linkedin.com/comm/jobs/view/4497568879/?trackingId=bdQSgXUnl0dG7hsl6pPZGg%3D%3D&refId=nHMSsdyKvwgtVtiMpi4NqQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BQtz9RM3eT0CoQUHyzAZJog%3D%3D&midToken=AQEISyqAMf6QBg&midSig=228ElkX1XAUYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497568879_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497568879_ssid_1639702183_fmid_bbso98~mxbwn0fk~2h_crv_5-null-bbso98~mxbwn0fk~2h-null-null&eid=bbso98-mxbwn0fk-2h&otpToken=ZGJlYWYxNmM5YWYzNDg0NzUzMTk4Y2JlM2ZlZjg4NmNiYTU4NmM0MGE1NWZjYjJlMTUxNjIyOWRiNjUwNjg5OGI3MDdiN2MzMDFmYTFlYTJiMGM5NTAxNTE2ZDc3MDQxMGIxODkxNTVjYWJiMjJjZmFhZDBkZjYwOWE5NWMxYmY0Mzc4MGRiYzYxYWI4YywyLDE%3D",
+   "org": "Spait Infotech",
+   "location": "Canada (Remote)",
+   "department": "",
+   "contract": "",
+   "description": "Spait Infotech · Canada (Remote) · Easy Apply",
+   "published": "2026-12-06",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:1268e7b7c2b92270",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991333313",
+   "title": "DGDDI (DG-PP) « Data analyst » chargé du traitement des données – Pôle Performance H/F",
+   "url": "https://www.adzuna.fr/details/5991333313?utm_medium=api&utm_source=b765adeb",
+   "org": "Choisir le Service Public",
+   "location": "Montreuil, Bobigny",
+   "department": "",
+   "contract": "CDD",
+   "description": "Informations générales Organisme de rattachement Services de la DG Référence MEF_2026-34195 Date de début de diffusion 03/12/2026 Date de parution 04/12/2026 Date de fin de diffusion 03/01/2027 Date limite de candidature 03/01/2027 Employeur Ministères économiques et financiers Versant Fonction Publique de l'Etat Catégorie Catégorie A (cadre) Nature de l'emploi Emploi ouvert aux titulaires et aux contractuels Domaine / Métier Numérique - Analyste de données Statut du poste Vacant Intitulé du po…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991333313",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991320074",
+   "title": "Demand Planner & Data Analyst (F/H)",
+   "url": "https://www.adzuna.fr/details/5991320074?utm_medium=api&utm_source=b765adeb",
+   "org": "Thales",
+   "location": "France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Lieu : Chatellerault, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991320074",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [
+    {
+     "source": "adzuna",
+     "url": "https://www.adzuna.fr/land/ad/5988554020?se=AG82EoHx8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=4A681BCCF97CABCB0961BF51DF5504DA55D65733"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -43174,8 +44130,60 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990509398",
+   "title": "Data Analyst confirmé",
+   "url": "https://www.adzuna.fr/details/5990509398?utm_medium=api&utm_source=b765adeb",
+   "org": "Direct Emploi",
+   "location": "1er-Arrondissement, Lyon",
+   "department": "",
+   "contract": "",
+   "description": "Description du poste : Dans le cadre du renforcement d'une équipe Data, nous recherchons un Data Analyst pour intervenir sur une mission longue, au sein d'un environnement structuré et orienté pilotage de la performance. Les principales missions seront les suivantes : Recueillir et analyser les besoins auprès des équipes métiers. Exploiter, structurer et analyser les données afin d'en extraire des informations pertinentes. Concevoir et faire évoluer des tableaux de bord et reportings. Développe…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990509398",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990508525",
+   "title": "Data Analyst confirmé",
+   "url": "https://www.adzuna.fr/details/5990508525?utm_medium=api&utm_source=b765adeb",
+   "org": "jobPosting",
+   "location": "1er-Arrondissement, Lyon",
+   "department": "",
+   "contract": "",
+   "description": "Entreprise : act digital est un groupe international de conseil et d'ingénierie qui accompagne ses clients dans leurs projets de transformation numérique. Présent dans 12 pays et fort de plus de 7 000 collaborateurs, nous mettons nos expertises au service de leurs enjeux en développement logiciel, cybersécurité, data, cloud et IA. Notre ambition : devenir le partenaire technologique de confiance des entreprises les plus innovantes, en concevant et sécurisant des systèmes qui renforcent leur per…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990508525",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "adzuna",
@@ -43200,33 +44208,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5990441484",
-   "title": "Data Analyst (F/H)",
-   "url": "https://www.adzuna.fr/details/5990441484?utm_medium=api&utm_source=b765adeb",
-   "org": "Carrefour",
-   "location": "Massy, Palaiseau",
-   "department": "",
-   "contract": "CDI temps plein",
-   "description": "Data Analyst (F/H) Vous êtes analytique, curieux et avez à cœur d'optimiser les décisions grâce aux données ? En tant que Data Analyst (F/H), vous êtes le garant de la transformation des données brutes en outils décisionnels pour la Supply Chain. Vos missions : Analyse des besoins : Conduire des interviews d'interlocuteurs clés, recueillir les exigences opérationnelles et collecter les retours pour faire évoluer continuellement les tableaux de bord. Conception et restitution : Développer des ra…",
-   "published": "2026-12-05",
-   "deadline": null,
-   "salary": "39 858 – 45 155 €",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5990441484",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43252,7 +44234,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43278,6 +44260,114 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5991332801",
+   "title": "Tech Lead Data Engineer – Product Engineering (R&PD)",
+   "url": "https://www.adzuna.fr/details/5991332801?utm_medium=api&utm_source=b765adeb",
+   "org": "Ekimetrics",
+   "location": "Paris, Ile-de-France",
+   "department": "",
+   "contract": "",
+   "description": "Since 2006, Ekimetrics has helped organizations turn their decisions into a lasting competitive advantage through AI solutions. Our dual ambition is to combine performance and sustainability to build durable leadership. Our solutions are a unique combination of People and technology. Our Eki.Decisions platform complements the expertise of our teams in marketing, commercial effectiveness and data science, connecting AI to the decisions that shape the whole organization. With a fully in-house tea…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5991332801",
+   "score": 35,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990054620",
+   "title": "Lead Data Scientist F/H (CDI)",
+   "url": "https://www.adzuna.fr/land/ad/5990054620?se=OOBoE4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=b765adeb&v=B12D2A3284AC71A27270BA70D185FACFFE83A14A",
+   "org": "RATP",
+   "location": "1er Arrondissement, Paris",
+   "department": "",
+   "contract": "CDI",
+   "description": "Le Groupe RATP, implanté dans 14 pays, sur quatre continents est le 5e groupe de transport public urbain au monde. Il est composé d'une maison-mère qui exploite le réseau francilien, un réseau multimodal parmi les plus complexes et d'une centaine de filiales qui proposent une variété d'expertises en France et à l'International. C'est une entreprise intégrée qui détient une expertise globale : Ingénierie, exploitation et maintenance. Quel sera votre quotidien ? En tant que Lead Data Scientist, v…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990054620",
+   "score": 35,
+   "fit": "lo",
+   "category": "ds",
+   "reasons": [
+    "zone géographique"
+   ],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "email",
+   "source_id": "f1caf058edd329ab",
+   "title": "Economiste statisticien (H/F)",
+   "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_42RzW7iMBRG3yXSsJqUOH_ESGhUQDCUoUNJUggbZDsOcUzi1HECTdV3HzOLLmY1qyudT5_u1T0fRmuMjVypuhkPh5l8YFVKafpARDmUZEgu_EfBJxnEvmvZLnKxk0EnGGRSlJNCYGajkx4lUiQ3JUVEsQ4pJiozk-Zid6IlYpeB4hPAoeNfuqLhwGOBBQYYT5wYHFJM0iBsYIZWj4i-k3meuZk-gO-VnDk8aeDikO6r2-aNguR1ieCSPSft0fSy-lQmEXXXcN9TMGt-vsT48LaqcPMbz5cvs-6gzCIAdRi53lUUu1tw2zi-hPG16jmMCsE6dxRaK2cfP-KqCrfRL6s5HtcIvM5ubzX0Fl15mOeyGHVJ7_URzzLVgHUslIng_Ekx5FmgD3ebtL5y8c2ZD26c4EkopqE_2ti4WCQrPxbTqbXGPU9n6XY7kEX99Yq2coVfOoFlGd-N0hh_GIgQ0VZqlWohng1G0HZtX4fofH4S-C8Glg1HwNIm7i1yYYRHuRTtOdehki39ou811ahj9Kr1aHoXpsH_KtMNxe8L_9FmfH7-AaGqvlAyAgAA/SdXXaavdnD0U7VX4d6BLvQ2pTc3tBqzRYJWig2KVmGY",
+   "org": "",
+   "location": "",
+   "department": "",
+   "contract": "",
+   "description": "",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "",
+   "via": "Indeed",
+   "extra": {},
+   "uid": "email:f1caf058edd329ab",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5990441484",
+   "title": "Data Analyst (F/H)",
+   "url": "https://www.adzuna.fr/details/5990441484?utm_medium=api&utm_source=b765adeb",
+   "org": "Carrefour",
+   "location": "Massy, Palaiseau",
+   "department": "",
+   "contract": "CDI temps plein",
+   "description": "Data Analyst (F/H) Vous êtes analytique, curieux et avez à cœur d'optimiser les décisions grâce aux données ? En tant que Data Analyst (F/H), vous êtes le garant de la transformation des données brutes en outils décisionnels pour la Supply Chain. Vos missions : Analyse des besoins : Conduire des interviews d'interlocuteurs clés, recueillir les exigences opérationnelles et collecter les retours pour faire évoluer continuellement les tableaux de bord. Conception et restitution : Développer des ra…",
+   "published": "2026-12-05",
+   "deadline": null,
+   "salary": "39 858 – 45 155 €",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5990441484",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -43305,35 +44395,7 @@
    ],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5990054620",
-   "title": "Lead Data Scientist F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5990054620?se=UtRQiLfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=b765adeb&v=B12D2A3284AC71A27270BA70D185FACFFE83A14A",
-   "org": "RATP",
-   "location": "1er Arrondissement, Paris",
-   "department": "",
-   "contract": "CDI",
-   "description": "Le Groupe RATP, implanté dans 14 pays, sur quatre continents est le 5e groupe de transport public urbain au monde. Il est composé d'une maison-mère qui exploite le réseau francilien, un réseau multimodal parmi les plus complexes et d'une centaine de filiales qui proposent une variété d'expertises en France et à l'International. C'est une entreprise intégrée qui détient une expertise globale : Ingénierie, exploitation et maintenance. Quel sera votre quotidien ? En tant que Lead Data Scientist, v…",
-   "published": "2026-12-05",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5990054620",
-   "score": 35,
-   "fit": "lo",
-   "category": "ds",
-   "reasons": [
-    "zone géographique"
-   ],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -43364,7 +44426,7 @@
      "url": "https://www.adzuna.fr/details/5991142336?utm_medium=api&utm_source=b765adeb"
     }
    ],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -43390,33 +44452,7 @@
    "reasons": [],
    "source_label": "Adzuna",
    "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "email",
-   "source_id": "f1caf058edd329ab",
-   "title": "Economiste statisticien (H/F)",
-   "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_42RzW7iMBRG3yXSsJqUOH_ESGhUQDCUoUNJUggbZDsOcUzi1HECTdV3HzOLLmY1qyudT5_u1T0fRmuMjVypuhkPh5l8YFVKafpARDmUZEgu_EfBJxnEvmvZLnKxk0EnGGRSlJNCYGajkx4lUiQ3JUVEsQ4pJiozk-Zid6IlYpeB4hPAoeNfuqLhwGOBBQYYT5wYHFJM0iBsYIZWj4i-k3meuZk-gO-VnDk8aeDikO6r2-aNguR1ieCSPSft0fSy-lQmEXXXcN9TMGt-vsT48LaqcPMbz5cvs-6gzCIAdRi53lUUu1tw2zi-hPG16jmMCsE6dxRaK2cfP-KqCrfRL6s5HtcIvM5ubzX0Fl15mOeyGHVJ7_URzzLVgHUslIng_Ekx5FmgD3ebtL5y8c2ZD26c4EkopqE_2ti4WCQrPxbTqbXGPU9n6XY7kEX99Yq2coVfOoFlGd-N0hh_GIgQ0VZqlWohng1G0HZtX4fofH4S-C8Glg1HwNIm7i1yYYRHuRTtOdehki39ou811ahj9Kr1aHoXpsH_KtMNxe8L_9FmfH7-AaGqvlAyAgAA/SdXXaavdnD0U7VX4d6BLvQ2pTc3tBqzRYJWig2KVmGY",
-   "org": "",
-   "location": "",
-   "department": "",
-   "contract": "",
-   "description": "",
-   "published": "2026-12-05",
-   "deadline": null,
-   "salary": "",
-   "via": "Indeed",
-   "extra": {},
-   "uid": "email:f1caf058edd329ab",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Alertes e-mail",
-   "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -43443,14 +44479,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
    "source_id": "5989740539",
    "title": "Demand Planner & Data Analyst (F/H) (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5989740539?se=3uQyh7fw8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=161CD24ED32DDCF834CCD11FB8D4F0ED307C1636",
+   "url": "https://www.adzuna.fr/land/ad/5989740539?se=aCe8EYHx8RGcRJXzHLkxvg&utm_medium=api&utm_source=b765adeb&v=161CD24ED32DDCF834CCD11FB8D4F0ED307C1636",
    "org": "THALES SA",
    "location": "Châtellerault-Nord, Châtellerault",
    "department": "",
@@ -43469,14 +44505,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
    "source_id": "5989736730",
    "title": "Data Analyst H/F (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5989736730?se=3uQyh7fw8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=C32B55FB735341D4B685DE57CC6ECB75E3827D1B",
+   "url": "https://www.adzuna.fr/land/ad/5989736730?se=AG82EoHx8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=C32B55FB735341D4B685DE57CC6ECB75E3827D1B",
    "org": "Les Colettes Sourcing",
    "location": "La Défense, Courbevoie",
    "department": "",
@@ -43495,7 +44531,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43530,7 +44566,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43556,7 +44592,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43582,7 +44618,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43617,7 +44653,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43643,14 +44679,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
    "source": "adzuna",
    "source_id": "5989212845",
    "title": "DATA STEWARD - Activits de Rparation F/H",
-   "url": "https://www.adzuna.fr/land/ad/5989212845?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=5110F13943D1AE5428C618398E66B326D4EF6259",
+   "url": "https://www.adzuna.fr/land/ad/5989212845?se=AG82EoHx8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=5110F13943D1AE5428C618398E66B326D4EF6259",
    "org": "Safran",
    "location": "France",
    "department": "",
@@ -43669,7 +44705,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43695,7 +44731,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-05"
   },
   {
@@ -43726,32 +44762,6 @@
   },
   {
    "source": "adzuna",
-   "source_id": "5988554020",
-   "title": "Demand Planner & Data Analyst (F/H)",
-   "url": "https://www.adzuna.fr/details/5988554020?utm_medium=api&utm_source=b765adeb",
-   "org": "Thales",
-   "location": "Châtellerault, Vienne",
-   "department": "",
-   "contract": "CDI",
-   "description": "Lieu : Chatellerault, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation…",
-   "published": "2026-12-03",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5988554020",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "adzuna",
    "source_id": "5988298352",
    "title": "DEPAFI 93 - Data Analyst (SIC)",
    "url": "https://www.adzuna.fr/details/5988298352?utm_medium=api&utm_source=b765adeb",
@@ -43773,15 +44783,15 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
    "source": "adzuna",
    "source_id": "5988193576",
    "title": "Data analyst Support (H/F) (Intérim)",
-   "url": "https://www.adzuna.fr/land/ad/5988193576?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=0B3028940FEF98A84E51D0DA0364E6FF60437BF0",
-   "org": "MANPOWER FRANCE",
+   "url": "https://www.adzuna.fr/land/ad/5988193576?se=AG82EoHx8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=0B3028940FEF98A84E51D0DA0364E6FF60437BF0",
+   "org": "Manpower France",
    "location": "Haute-Garonne, Occitanie",
    "department": "",
    "contract": "CDD",
@@ -43799,7 +44809,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -43825,7 +44835,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -43851,7 +44861,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -43882,7 +44892,7 @@
     }
    ],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -43908,7 +44918,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -43934,7 +44944,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -43960,7 +44970,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -43986,14 +44996,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
    "source": "adzuna",
    "source_id": "5987176050",
    "title": "Data Analyst Confirmé F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5987176050?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=F6B3F822169F208264507F1FFB6D92F2E846DCFB",
+   "url": "https://www.adzuna.fr/land/ad/5987176050?se=AG82EoHx8RGd66TepZIIPg&utm_medium=api&utm_source=b765adeb&v=F6B3F822169F208264507F1FFB6D92F2E846DCFB",
    "org": "JEMS",
    "location": "Rhône, Auvergne-Rhône-Alpes",
    "department": "",
@@ -44012,40 +45022,14 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5987138741",
-   "title": "DATA ANALYST F/H",
-   "url": "https://www.adzuna.fr/land/ad/5987138741?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=09FC5D4E6D030CEF08A6A381A506895F53BD51E0",
-   "org": "Cérience",
-   "location": "Mirebeau, Poitiers",
-   "department": "",
-   "contract": "CDD",
-   "description": "Le poste de DATA ANALYST F/H Dans le cadre du renforcement de son équipe Data Léo, Responsable Cellule Data Management souhaite vous avoir dans son équipe sur notre site de Cissé (à 20 min de Poitiers) en CDD à partir de janvier 2027. En soutien des équipes métiers, vos missions seront : Elaborer des fichiers de saisie pour intégration dans la base de données de l’ERP ; Recueillir des besoins auprès des pilotes métiers et contrôler la cohérence des informations transmises ; Saisir des données d…",
-   "published": "2026-12-03",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5987138741",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-04"
   },
   {
    "source": "adzuna",
    "source_id": "5988225058",
    "title": "Lead Data Scientist F/H (I2P/CE DATA)",
-   "url": "https://www.adzuna.fr/details/5988225058?utm_medium=api&utm_source=b765adeb",
+   "url": "https://www.adzuna.fr/land/ad/5988225058?se=wgtdGYHx8RGlo5GB12f8tg&utm_medium=api&utm_source=b765adeb&v=0CDBA5C1047D6BB68EFDABC6207AAC8DB18872AE",
    "org": "RATP",
    "location": "Paris, Ile-de-France",
    "department": "",
@@ -44066,33 +45050,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5988281079",
-   "title": "Analyste de données coût environnemental des produits alimentaires",
-   "url": "https://www.adzuna.fr/details/5988281079?utm_medium=api&utm_source=b765adeb",
-   "org": "bloc-marque",
-   "location": "France",
-   "department": "",
-   "contract": "CDD",
-   "description": "Vos missions en quelques mots L'analyste de données coût environnemental des produits alimentaires est chargé de mobiliser les meilleures données environnementales disponibles concernant les produits alimentaires (BAFU, Agribalyse) pour les rendre utilisables dans le service public numérique Ecobalyse afin de construire le coût environnemental. Quelques activités : - Assurer le lien, voire contribuer, à l'enrichissement de la base Agribalyse dans le cadre du groupement d'intérêt scientifique Re…",
-   "published": "2026-12-03",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5988281079",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -44120,7 +45078,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-04"
   },
   {
@@ -44146,6 +45104,58 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5987138741",
+   "title": "DATA ANALYST F/H",
+   "url": "https://www.adzuna.fr/land/ad/5987138741?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=09FC5D4E6D030CEF08A6A381A506895F53BD51E0",
+   "org": "Cérience",
+   "location": "Mirebeau, Poitiers",
+   "department": "",
+   "contract": "CDD",
+   "description": "Le poste de DATA ANALYST F/H Dans le cadre du renforcement de son équipe Data Léo, Responsable Cellule Data Management souhaite vous avoir dans son équipe sur notre site de Cissé (à 20 min de Poitiers) en CDD à partir de janvier 2027. En soutien des équipes métiers, vos missions seront : Elaborer des fichiers de saisie pour intégration dans la base de données de l’ERP ; Recueillir des besoins auprès des pilotes métiers et contrôler la cohérence des informations transmises ; Saisir des données d…",
+   "published": "2026-12-03",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5987138741",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5988281079",
+   "title": "Analyste de données coût environnemental des produits alimentaires",
+   "url": "https://www.adzuna.fr/details/5988281079?utm_medium=api&utm_source=b765adeb",
+   "org": "bloc-marque",
+   "location": "France",
+   "department": "",
+   "contract": "CDD",
+   "description": "Vos missions en quelques mots L'analyste de données coût environnemental des produits alimentaires est chargé de mobiliser les meilleures données environnementales disponibles concernant les produits alimentaires (BAFU, Agribalyse) pour les rendre utilisables dans le service public numérique Ecobalyse afin de construire le coût environnemental. Quelques activités : - Assurer le lien, voire contribuer, à l'enrichissement de la base Agribalyse dans le cadre du groupement d'intérêt scientifique Re…",
+   "published": "2026-12-03",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5988281079",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-04"
   },
@@ -44337,84 +45347,6 @@
   },
   {
    "source": "adzuna",
-   "source_id": "5986709284",
-   "title": "Analyste DATA H/F",
-   "url": "https://www.adzuna.fr/details/5986709284?utm_medium=api&utm_source=b765adeb",
-   "org": "Crit",
-   "location": "Magny-les-Hameaux, Maurepas",
-   "department": "",
-   "contract": "CDD",
-   "description": "Notre client, acteur majeur du secteur aéronautique et spatial basé à Magny-les-Hameaux (78), recherche 2 Data Analysts H/F dans le cadre d'un accroissement temporaire d'activité. Vos missions principales : - Recueillir les besoins des clients internes et externes, formuler et clarifier les demandes afin de conseiller sur le choix d'une solution appropriée - Identifier les données nécessaires aux analyses des futurs utilisateurs - Traiter et nettoyer les données afin d'en extraire des informati…",
-   "published": "2026-12-02",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5986709284",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5986472560",
-   "title": "Data Analyst - Manufacturing Engineering & Quality",
-   "url": "https://www.adzuna.fr/details/5986472560?utm_medium=api&utm_source=b765adeb",
-   "org": "Accenture",
-   "location": "France",
-   "department": "",
-   "contract": "temps plein",
-   "description": "Dans un souci d’accessibilité et de clarté, le point médian n’est pas utilisé dans cette annonce. Tous les termes employés se réfèrent aussi bien au genre féminin que masculin. Et si vous viviez l’expérience du changement ? Développer, imaginer, créer, digitaliser, accompagner, transformer : l’expérience du changement est stimulante et épanouissante. Nous vous proposons de venir la vivre avec nous, en rejoignant un univers où le design de solutions rencontre la technologie de pointe. Faites bou…",
-   "published": "2026-12-02",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5986472560",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5986429439",
-   "title": "Data analyst F/H (CDI)",
-   "url": "https://www.adzuna.fr/land/ad/5986429439?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=D46330004AF1D2DD5F22FC3DD48FC3B0E71AE94F",
-   "org": "POK",
-   "location": "Romilly-sur-Seine 1er Canton, Nogent-sur-Seine",
-   "department": "",
-   "contract": "CDI",
-   "description": "Créée en 1976, la société POK® est l un des leaders européens dans la fabrication de matériels de lutte contre l incendie. POK commercialise plus de 300 000 produits chaque année dont près de 60 % sont exportés. De nos jours, la société POK développe des produits et des technologies pour les Sapeurs-Pompiers et elle propose également des solutions adaptées aux divers types industries ainsi qu à de nombreux secteurs d activité. POK est reconnue mondialement pour son savoir-faire et la qualité de…",
-   "published": "2026-12-02",
-   "deadline": null,
-   "salary": "",
-   "via": "",
-   "extra": {},
-   "uid": "adzuna:5986429439",
-   "score": 35,
-   "fit": "lo",
-   "category": "da",
-   "reasons": [],
-   "source_label": "Adzuna",
-   "also_on": [],
-   "active": true,
-   "last_seen": "2026-12-05",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "adzuna",
    "source_id": "5986175730",
    "title": "Data Analyst / BI – Power BI & SQL (H/F)",
    "url": "https://www.adzuna.fr/details/5986175730?utm_medium=api&utm_source=b765adeb",
@@ -44436,7 +45368,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -44462,7 +45394,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -44488,7 +45420,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -44514,6 +45446,84 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5986709284",
+   "title": "Analyste DATA H/F",
+   "url": "https://www.adzuna.fr/details/5986709284?utm_medium=api&utm_source=b765adeb",
+   "org": "Crit",
+   "location": "Magny-les-Hameaux, Maurepas",
+   "department": "",
+   "contract": "CDD",
+   "description": "Notre client, acteur majeur du secteur aéronautique et spatial basé à Magny-les-Hameaux (78), recherche 2 Data Analysts H/F dans le cadre d'un accroissement temporaire d'activité. Vos missions principales : - Recueillir les besoins des clients internes et externes, formuler et clarifier les demandes afin de conseiller sur le choix d'une solution appropriée - Identifier les données nécessaires aux analyses des futurs utilisateurs - Traiter et nettoyer les données afin d'en extraire des informati…",
+   "published": "2026-12-02",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5986709284",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5986472560",
+   "title": "Data Analyst - Manufacturing Engineering & Quality",
+   "url": "https://www.adzuna.fr/details/5986472560?utm_medium=api&utm_source=b765adeb",
+   "org": "Accenture",
+   "location": "France",
+   "department": "",
+   "contract": "temps plein",
+   "description": "Dans un souci d’accessibilité et de clarté, le point médian n’est pas utilisé dans cette annonce. Tous les termes employés se réfèrent aussi bien au genre féminin que masculin. Et si vous viviez l’expérience du changement ? Développer, imaginer, créer, digitaliser, accompagner, transformer : l’expérience du changement est stimulante et épanouissante. Nous vous proposons de venir la vivre avec nous, en rejoignant un univers où le design de solutions rencontre la technologie de pointe. Faites bou…",
+   "published": "2026-12-02",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5986472560",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5986429439",
+   "title": "Data analyst F/H (CDI)",
+   "url": "https://www.adzuna.fr/land/ad/5986429439?se=oDKqh7fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=b765adeb&v=D46330004AF1D2DD5F22FC3DD48FC3B0E71AE94F",
+   "org": "POK",
+   "location": "Romilly-sur-Seine 1er Canton, Nogent-sur-Seine",
+   "department": "",
+   "contract": "CDI",
+   "description": "Créée en 1976, la société POK® est l un des leaders européens dans la fabrication de matériels de lutte contre l incendie. POK commercialise plus de 300 000 produits chaque année dont près de 60 % sont exportés. De nos jours, la société POK développe des produits et des technologies pour les Sapeurs-Pompiers et elle propose également des solutions adaptées aux divers types industries ainsi qu à de nombreux secteurs d activité. POK est reconnue mondialement pour son savoir-faire et la qualité de…",
+   "published": "2026-12-02",
+   "deadline": null,
+   "salary": "",
+   "via": "",
+   "extra": {},
+   "uid": "adzuna:5986429439",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Adzuna",
+   "also_on": [],
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-03"
   },
@@ -44830,7 +45840,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-10"
   },
   {
@@ -44856,7 +45866,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-01"
   },
   {
@@ -44882,7 +45892,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-09"
   },
   {
@@ -45231,7 +46241,7 @@
    "source_label": "Adzuna",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -45257,7 +46267,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-12-03"
   },
   {
@@ -45283,7 +46293,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-30"
   },
   {
@@ -45439,8 +46449,55 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
+  },
+  {
+   "source": "email",
+   "source_id": "bc4eb728ea4c942c",
+   "title": "Data Analyst (Remote)",
+   "url": "https://www.linkedin.com/comm/jobs/view/4495380091/?trackingId=RZ0ZegI9VPKCeC26vYJjEQ%3D%3D&refId=LeS%2BDv%2BiqYYYPHtBtKPJQQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B%2Bw5v45imR8uUk0a7SF%2BpGg%3D%3D&midToken=AQEISyqAMf6QBg&midSig=0wPZ5H5jwcLcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495380091_ssid_1639702183_fmid_bbso98~mx1s9qfm~fi_crv_4&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495380091_ssid_1639702183_fmid_bbso98~mx1s9qfm~fi_crv_4-null-bbso98~mx1s9qfm~fi-null-null&eid=bbso98-mx1s9qfm-fi&otpToken=YjAwNzNkNjdjY2Q3NTMxNzFjMTYxYWUxMmRhNTVmNzY2ZWE5ZDgxYTE3NDk2YjhkYTdlOTBhODBlNmUxYzg4MWE0NmI5YmVlZDk5Y2FmMjc5NDU4MTQ3NWRmZGIzOTIyNGI3Y2I5NTAwNWU1ZDE2ZTM3MTg1ZjZhODZhZTI0ZWIwNGViNDNhNTRkY2Q0NywyLDE%3D",
+   "org": "Hired",
+   "location": "Canada (Remote)",
+   "department": "",
+   "contract": "",
+   "description": "Hired · Canada (Remote)",
+   "published": "2026-11-29",
+   "deadline": null,
+   "salary": "",
+   "via": "LinkedIn",
+   "extra": {},
+   "uid": "email:bc4eb728ea4c942c",
+   "score": 35,
+   "fit": "lo",
+   "category": "da",
+   "reasons": [],
+   "source_label": "Alertes e-mail",
+   "also_on": [
+    {
+     "source": "email",
+     "url": "https://www.linkedin.com/comm/jobs/view/4495399813/?trackingId=5lXuidDsaMulDUN4UMwOkw%3D%3D&refId=rZzR8torCuq%2Bo47BZauesA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUHFuTuEnQ%2BmTUaG6hmc9QQ%3D%3D&midToken=AQEISyqAMf6QBg&midSig=1ZCscbqbxsNIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495399813_ssid_1639702183_fmid_bbso98~mx4eksk9~g4_crv_1&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495399813_ssid_1639702183_fmid_bbso98~mx4eksk9~g4_crv_1-null-bbso98~mx4eksk9~g4-null-null&eid=bbso98-mx4eksk9-g4&otpToken=NTkxMWJjOTM2MjlhZjEyNjljZjIzMTlmZmE2MzAxMmUzZTA2MzhmZThmNDZlZjY2YmZkOGYxNjEwZmFiNzNhNWQwYTEwMzExNTljNzYwOGIzNWRmMzhmMWU3YmZlYWE0NDJiYzMyZDg5YTk4ODA3OWVhN2E1YTJhZTcwNjhmNjU1ODA0ZjJhYzg1NmVkZSwyLDE%3D"
+    },
+    {
+     "source": "email",
+     "url": "https://www.linkedin.com/comm/jobs/view/4496296399/?trackingId=S88FH6B5OiL6RzVTXG5qsA%3D%3D&refId=r0QVLBOrG%2BCjYg3v004pEQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B35L1xJtLSaeYcGU6jy2R%2BA%3D%3D&midToken=AQEISyqAMf6QBg&midSig=0sgj8M5fLsPsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4496296399_ssid_1639702183_fmid_bbso98~mx6b5xgf~qx_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4496296399_ssid_1639702183_fmid_bbso98~mx6b5xgf~qx_crv_9-null-bbso98~mx6b5xgf~qx-null-null&eid=bbso98-mx6b5xgf-qx&otpToken=NTRlZDk2NjdlYWIyOGQyNjliNDdkZjQ1OGQyNjEwMGUzMzA1OWJlOWM1YmRkYzhiZTU2NTJlNDNlYTUxODhjZWE5ODJhZDg4ZjQ1ZDMzZjQ4NzRmYjBjNjM5YzU5NDZkNTE1NzkzOTEzYzJmNGI2MDQ0YWUzY2YzZmQ4NGQzOWNjMTZiNTY4MThjOWNhMywyLDE%3D"
+    },
+    {
+     "source": "email",
+     "url": "https://www.linkedin.com/comm/jobs/view/4496905797/?trackingId=iJIZOKQ3TeJESh8A0ttgXw%3D%3D&refId=KMC2i9MNQIagXVkFArC5oQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B%2FtpnNeGDQDmUg5biTayMRQ%3D%3D&midToken=AQEISyqAMf6QBg&midSig=3Ei0R9QntYQYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4496905797_ssid_1639702183_fmid_bbso98~mx7qls8f~pz_crv_1&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4496905797_ssid_1639702183_fmid_bbso98~mx7qls8f~pz_crv_1-null-bbso98~mx7qls8f~pz-null-null&eid=bbso98-mx7qls8f-pz&otpToken=NzhjMzA0YjJiMjA4NGYzZGVjNjFkMWFkMzI3NDg3NzVkMDc4ODI3NWY2ZjVmZmYwYzE2MmY0N2ExZTI0MmYzZGYzNGM5ZjMxNDBmNzFhYzlmMzc4Y2YzZTJiOTdlMmZjMTYxYzgxZWVhYjkxOTUwNGM3OTA5YTQ1NmY1MDY2NWI4YjE4YjgzYzAwODczNSwyLDE%3D"
+    },
+    {
+     "source": "email",
+     "url": "https://www.linkedin.com/comm/jobs/view/4497153041/?trackingId=GpYyakxtm9FjlqCq%2Bu5TEw%3D%3D&refId=IRqKXQJ59vHR8aJrPLG6LQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BHX3znKSFRW2xW9v8Nl680g%3D%3D&midToken=AQEISyqAMf6QBg&midSig=0tBHvewdoYRYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497153041_ssid_1639702183_fmid_bbso98~mx8owcv9~an_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497153041_ssid_1639702183_fmid_bbso98~mx8owcv9~an_crv_8-null-bbso98~mx8owcv9~an-null-null&eid=bbso98-mx8owcv9-an&otpToken=ZTI0Zjk2Y2VjZDgwZTVhYTMyYzBmZDZiMzVlN2FkODE3ZjIzM2ZhNzNhZGQxNjM0NDcxMjcyODBhZDQ2MDhjOGNkNjBkMTE1MmU3Y2VlNTEwZjc5YzU1ZGMxMmZiNTlhNzRjZjEzZjI4N2Q2YTFmZDQwOTdmNWViZjEwZTU4MmYwZDM3MzkxNjI0MmRjNywyLDE%3D"
+    },
+    {
+     "source": "email",
+     "url": "https://www.linkedin.com/comm/jobs/view/4497503918/?trackingId=kBwXiL%2BaR0x2SP0jgsO7cw%3D%3D&refId=lHlDEITasSwXYsjpeOGn%2Bg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BzUmwXtuJQ4q2MSaQgbKy3w%3D%3D&midToken=AQEISyqAMf6QBg&midSig=3BglTwd6LcTsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497503918_ssid_1639702183_fmid_bbso98~mxacwtwm~mg_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497503918_ssid_1639702183_fmid_bbso98~mxacwtwm~mg_crv_5-null-bbso98~mxacwtwm~mg-null-null&eid=bbso98-mxacwtwm-mg&otpToken=NzdjYWY1ZjNkYTg3MzNiYWIxZjI1MDhlZWUwYjlhMTc5OTA2MjQxNWI5NGUwNDEzODg4OWIyNzI2MTM1MzQwYzkwM2Q0NDZiZmFlNjM3ZWI2MDhkNWQ2OGFlZjVmNTJmMTAwN2ZkMWJhMzc1MGU4ZDYyYTI1YzE5NjBiMDMwZGFmMmU1MzE2NTk2MThhNywyLDE%3D"
+    }
+   ],
+   "active": true,
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "email",
@@ -45465,7 +46522,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -45491,7 +46548,7 @@
    "source_label": "Alertes e-mail",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-29"
   },
   {
@@ -45763,7 +46820,7 @@
    "reasons": [],
    "source_label": "Alertes e-mail",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-28"
   },
@@ -45814,7 +46871,7 @@
      "url": "https://www.linkedin.com/comm/jobs/view/4497503918/?trackingId=kBwXiL%2BaR0x2SP0jgsO7cw%3D%3D&refId=lHlDEITasSwXYsjpeOGn%2Bg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BzUmwXtuJQ4q2MSaQgbKy3w%3D%3D&midToken=AQEISyqAMf6QBg&midSig=3BglTwd6LcTsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497503918_ssid_1639702183_fmid_bbso98~mxacwtwm~mg_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4497503918_ssid_1639702183_fmid_bbso98~mxacwtwm~mg_crv_5-null-bbso98~mxacwtwm~mg-null-null&eid=bbso98-mxacwtwm-mg&otpToken=NzdjYWY1ZjNkYTg3MzNiYWIxZjI1MDhlZWUwYjlhMTc5OTA2MjQxNWI5NGUwNDEzODg4OWIyNzI2MTM1MzQwYzkwM2Q0NDZiZmFlNjM3ZWI2MDhkNWQ2OGFlZjVmNTJmMTAwN2ZkMWJhMzc1MGU4ZDYyYTI1YzE5NjBiMDMwZGFmMmU1MzE2NTk2MThhNywyLDE%3D"
     }
    ],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05"
   },
@@ -45840,7 +46897,7 @@
    "reasons": [],
    "source_label": "Alertes e-mail",
    "also_on": [],
-   "active": true,
+   "active": false,
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-29"
   },
@@ -55230,7 +56287,7 @@
    "source_label": "CNRS",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -55259,7 +56316,7 @@
    "why": "Exposition météo à court terme et hospitalisations : séries temporelles, mais domaine éloigné.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
@@ -55286,7 +56343,7 @@
    "why": "Demande 6 ans de déploiement en production : décalé, mais EDF recrute souvent. À garder en veille.",
    "also_on": [],
    "active": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-06"
   },
   {
