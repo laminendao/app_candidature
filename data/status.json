@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-10T20:59:29+00:00",
- "raw": 1388,
- "unique": 1283,
+ "generated": "2026-12-11T22:00:31+00:00",
+ "raw": 1432,
+ "unique": 1301,
  "sources": [
   {
    "id": "france_travail",
@@ -19,10 +19,10 @@
    "homepage": "https://www.adzuna.fr",
    "enabled": true,
    "state": "ok",
-   "count": 691,
+   "count": 727,
    "message": "",
    "warnings": [],
-   "seconds": 22.4
+   "seconds": 33.8
   },
   {
    "id": "cnrs",
@@ -41,10 +41,10 @@
    "homepage": "https://jobs.inria.fr/public/classic/fr/offres",
    "enabled": true,
    "state": "ok",
-   "count": 125,
+   "count": 127,
    "message": "",
    "warnings": [],
-   "seconds": 1.3
+   "seconds": 2.3
   },
   {
    "id": "sfds",
@@ -55,7 +55,7 @@
    "count": 15,
    "message": "",
    "warnings": [],
-   "seconds": 1.4
+   "seconds": 1.2
   },
   {
    "id": "cesi",
@@ -66,7 +66,7 @@
    "count": 16,
    "message": "",
    "warnings": [],
-   "seconds": 1.8
+   "seconds": 1.2
   },
   {
    "id": "hellowork",
@@ -84,10 +84,10 @@
    "homepage": "https://mail.google.com",
    "enabled": true,
    "state": "ok",
-   "count": 274,
+   "count": 280,
    "message": "",
    "warnings": [],
-   "seconds": 226.6
+   "seconds": 7.1
   },
   {
    "id": "rss",
