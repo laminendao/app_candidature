@@ -13,14 +13,15 @@
    "closes_time": "13h",
    "confirmed": true,
    "steps": "Admissibilité et auditions de mars à mai 2027, admission en juin-juillet 2027.",
-   "why": "Section 6 (informatique, ML/XAI), section 7 (signal, automatique : pronostic/RUL) et section 41 (statistique). On peut candidater à plusieurs sections.",
+   "why": "Sections renumérotées depuis 2025 : section 1 (mathématiques et interactions, ex-41 ; concours 01/02 avec 2 postes prioritaires « interactions des maths avec d'autres disciplines »), section 2 (informatique, ex-06), section 3 (signaux, images, automatique, ex-07). Plusieurs concours possibles.",
    "todo": [
-    "Choisir 2-3 sections (6, 7, 41, CID)",
-    "Contacter les directeurs de 2-3 labos d'accueil",
-    "Projet de recherche (~10 p.) par section",
+    "Lister les concours ouverts en sections 1, 2, 3 et CID",
+    "Choisir 3 vœux d'affectation (dont 2 hors Île-de-France)",
+    "Contacter les directeurs des labos visés",
+    "Projet de recherche par concours",
     "Exposé des travaux",
     "Thèse, rapports de soutenance, diplôme",
-    "Envois postaux éventuels AVANT la clôture"
+    "Valider le dossier AVANT le 14/01 13h"
    ],
    "url": "https://carrieres.cnrs.fr/en/external-competitions-for-researchers-m-f/"
   },
