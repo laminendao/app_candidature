@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-15",
+ "note": "Dates vérifiées le 15/12/2026. « confirmed: false » = calendrier pas encore publié, dates estimées d'après la session précédente.",
+ "concours": [
+  {
+   "id": "cnrs-crcn-2027",
+   "org": "CNRS",
+   "title": "Chargé·e de recherche de classe normale (CRCN) – concours 2027",
+   "kind": "Chercheur titulaire",
+   "fit": "hi",
+   "opens": "2026-12-14",
+   "closes": "2027-01-14",
+   "closes_time": "13h",
+   "confirmed": true,
+   "steps": "Admissibilité et auditions de mars à mai 2027, admission en juin-juillet 2027.",
+   "why": "Section 6 (informatique, ML/XAI), section 7 (signal, automatique : pronostic/RUL) et section 41 (statistique). On peut candidater à plusieurs sections.",
+   "todo": [
+    "Choisir 2-3 sections (6, 7, 41, CID)",
+    "Contacter les directeurs de 2-3 labos d'accueil",
+    "Projet de recherche (~10 p.) par section",
+    "Exposé des travaux",
+    "Thèse, rapports de soutenance, diplôme",
+    "Envois postaux éventuels AVANT la clôture"
+   ],
+   "url": "https://carrieres.cnrs.fr/en/external-competitions-for-researchers-m-f/"
+  },
+  {
+   "id": "insed-docteurs-2027",
+   "org": "Insee",
+   "title": "Ingénieur de la statistique, de l'économie et de la donnée (Insed) – concours réservé aux docteurs",
+   "kind": "Haute fonction publique (corps A+)",
+   "fit": "hi",
+   "opens": "2027-01-05",
+   "closes": "2027-02-09",
+   "closes_time": "15h",
+   "confirmed": true,
+   "steps": "Oral d'admission le 24 mai 2027. Une seule place pour cette première session.",
+   "why": "Nouvelle voie ouverte en 2027 pour les docteurs dans un domaine du corps (statistique, données). Ton ITS de l'ENSAE Dakar et ta thèse en maths appliquées collent pile.",
+   "todo": [
+    "Lire la notice 2027 dès sa publication",
+    "Dossier d'inscription papier à poster avant le 09/02",
+    "Préparer l'oral (parcours + motivation service public)"
+   ],
+   "url": "https://www.insee.fr/fr/information/9031228"
+  },
+  {
+   "id": "inserm-crcn-2027",
+   "org": "Inserm",
+   "title": "Chargé·e de recherche (CRCN) – concours 2027",
+   "kind": "Chercheur titulaire",
+   "fit": "mid",
+   "opens": null,
+   "closes": null,
+   "confirmed": false,
+   "estimate": "Ouverture attendue vers décembre-janvier ; en 2026, présélections début mars et auditions fin mars-début avril.",
+   "why": "CSS 6 (santé publique, santé des populations) et CSS 7 (technologies pour la santé) : biostatistique, IA et séries temporelles médicales. Il faut un labo Inserm d'accueil (ex. CESP, où tu as candidaté en post-doc).",
+   "todo": [
+    "Surveiller pro.inserm.fr",
+    "Identifier une unité Inserm d'accueil"
+   ],
+   "url": "https://pro.inserm.fr/rubriques/nous-rejoindre/concours-charge-de-recherche-crcn/postuler-crcn"
+  },
+  {
+   "id": "inria-crcn-2027",
+   "org": "Inria",
+   "title": "Chargé·e de recherche (CRCN) et ISFP – campagne 2027",
+   "kind": "Chercheur titulaire / tenure-track",
+   "fit": "hi",
+   "opens": null,
+   "closes": null,
+   "confirmed": false,
+   "estimate": "Calendrier 2027 non publié. Très peu de postes (6 CRCN en 2026) : à préparer avec une équipe-projet qui te soutient.",
+   "why": "ML, XAI et séries temporelles sont au cœur d'Inria. Les équipes MALT (Rennes) et MAGNET (Lille), où tu as candidaté en post-doc, sont des points d'entrée.",
+   "todo": [
+    "Surveiller la page concours d'Inria",
+    "Sonder une équipe-projet pour un soutien"
+   ],
+   "url": "https://recrutement.inria.fr/public/classic/fr/offres"
+  },
+  {
+   "id": "ird-crcn-2027",
+   "org": "IRD",
+   "title": "Chargé·e de recherche (CRCN) – concours 2027",
+   "kind": "Chercheur titulaire",
+   "fit": "hi",
+   "opens": null,
+   "closes": null,
+   "confirmed": false,
+   "estimate": "En 2026 : inscriptions du 10 février au 10 mars, 19 postes CRCN. Attendu à la même période en 2027.",
+   "why": "Recherche en partenariat avec les pays du Sud. Tes travaux sur les réanalyses climatiques en Afrique de l'Ouest et ton ancrage au Sénégal sont un vrai atout ici.",
+   "todo": [
+    "Lire le guide du candidat 2027 (postes prioritaires par CSS)",
+    "Trouver une UMR IRD d'accueil (idéalement avec un pied à Dakar)"
+   ],
+   "url": "https://www.ird.fr"
+  },
+  {
+   "id": "mcf-synchro-2027",
+   "org": "Universités (Odyssée)",
+   "title": "Maître de conférences – campagne synchronisée 2027",
+   "kind": "Enseignant-chercheur titulaire",
+   "fit": "hi",
+   "opens": "2027-03-02",
+   "closes": "2027-04-02",
+   "closes_time": "16h",
+   "confirmed": true,
+   "steps": "Postes publiés début mars sur Odyssée ; auditions en avril-mai ; vœux en juin.",
+   "why": "Tu es qualifié en sections 26 et 27. Chaque établissement fixe sa propre date limite dans cette fenêtre.",
+   "todo": [
+    "Repérer les fiches de poste 26/27 dès le 2 mars",
+    "Dossier type (CV, travaux, projets recherche et enseignement)",
+    "Pièces de qualification à jour"
+   ],
+   "url": "https://www.galaxie.enseignementsup-recherche.gouv.fr"
+  },
+  {
+   "id": "uge-cr-2027",
+   "org": "Université Gustave Eiffel",
+   "title": "Chargé·e de recherche du développement durable (CRCN) – concours 2027",
+   "kind": "Chercheur titulaire",
+   "fit": "mid",
+   "opens": null,
+   "closes": null,
+   "confirmed": false,
+   "estimate": "Postes fléchés publiés au printemps. À vérifier sur le site recrutement de l'université.",
+   "why": "Transports, infrastructures, ville : surveillance et maintenance prédictive d'ouvrages, données de capteurs.",
+   "todo": [
+    "Vérifier s'il y a un profil maintenance / données de capteurs"
+   ],
+   "url": "https://recrutement.univ-gustave-eiffel.fr"
+  },
+  {
+   "id": "cpj-fil-de-leau",
+   "org": "Universités et organismes",
+   "title": "Chaires de professeur junior (CPJ)",
+   "kind": "Tenure-track (titularisation PR/DR après 3 à 6 ans)",
+   "fit": "mid",
+   "opens": null,
+   "closes": null,
+   "confirmed": false,
+   "estimate": "Publiées au fil de l'eau toute l'année, chacune avec sa propre date limite.",
+   "why": "Une alternative au CRCN/MCF quand un profil de chaire porte sur l'IA, les données ou la maintenance.",
+   "todo": [
+    "Recherche « chaire de professeur junior » sur Choisir le service public"
+   ],
+   "url": "https://choisirleservicepublic.gouv.fr"
+  },
+  {
+   "id": "agreg-docteurs-2027",
+   "org": "Éducation nationale",
+   "title": "Agrégation externe spéciale « docteurs » – mathématiques",
+   "kind": "Enseignement secondaire",
+   "fit": "mid",
+   "opens": null,
+   "closes": "2026-11-25",
+   "closes_time": "12h",
+   "confirmed": true,
+   "steps": "Écrits du 17 février au 5 mars 2027 (dates indicatives).",
+   "why": "Inscriptions closes. Si tu es inscrit, les écrits approchent.",
+   "todo": [],
+   "url": "https://www.devenirenseignant.gouv.fr"
+  },
+  {
+   "id": "inrae-crcn",
+   "org": "INRAE",
+   "title": "Chargé·e de recherche (CRCN) – concours « sur projet »",
+   "kind": "Chercheur titulaire",
+   "fit": "lo",
+   "opens": "2026-05-19",
+   "closes": "2026-07-09",
+   "confirmed": true,
+   "steps": "Session 2026 terminée. INRAE organise ce concours tous les deux ans.",
+   "why": "Rien à faire cette année. À noter pour 2028 (agronomie numérique, modélisation).",
+   "todo": [],
+   "url": "https://jobs.inrae.fr/en/open-competitions/open-competitions-research-scientists-call-research-projects-crcn"
+  }
+ ]
+}

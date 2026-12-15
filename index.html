@@ -29,6 +29,7 @@
     <nav class="tabs" role="tablist" aria-label="Sections">
       <button role="tab" class="tab" id="tab-offres" data-tab="offres" aria-selected="true">Offres <small id="n-offres"></small></button>
       <button role="tab" class="tab" id="tab-candidatures" data-tab="candidatures" aria-selected="false">Mes candidatures <small id="n-candidatures"></small></button>
+      <button role="tab" class="tab" id="tab-concours" data-tab="concours" aria-selected="false">Concours <small id="n-concours"></small></button>
       <button role="tab" class="tab" id="tab-echeances" data-tab="echeances" aria-selected="false">Échéances <small id="n-echeances"></small></button>
       <button role="tab" class="tab" id="tab-liens" data-tab="liens" aria-selected="false">Liens rapides</button>
       <button role="tab" class="tab" id="tab-sources" data-tab="sources" aria-selected="false">Sources <small id="n-sources"></small></button>
@@ -81,6 +82,13 @@
     <section id="panel-candidatures" class="panel" role="tabpanel" aria-labelledby="tab-candidatures" hidden>
       <p class="intro">Fais glisser un post-it d'une colonne à l'autre (ou utilise les flèches ‹ ›). Une candidature envoyée depuis plus de 14 jours affiche « Relancer ? ».</p>
       <div class="board-wrap"><div class="board" id="board"></div></div>
+    </section>
+
+    <!-- CONCOURS -->
+    <section id="panel-concours" class="panel" role="tabpanel" aria-labelledby="tab-concours" hidden>
+      <p class="intro" id="concours-intro">Concours de la fonction publique (recherche, enseignement supérieur, statistique publique). Liste tenue dans <code>profiles/&lt;profil&gt;/concours.json</code>.</p>
+      <div class="chips" role="group" aria-label="État" id="cc-chips"></div>
+      <div class="concours" id="concours"></div>
     </section>
 
     <!-- ÉCHÉANCES -->

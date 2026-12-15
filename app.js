@@ -12,12 +12,14 @@
   const NEW_DAYS = 2;
   const PAGE = 30;
   const DAY = 86400000;
+  const CC_STATUSES = ["—", "Je vise", "Dossier en cours", "Inscrit·e", "Admissible", "Lauréat·e", "Non retenu", "Pas pour moi"];
+  const CC_DROP = new Set(["Non retenu", "Pas pour moi"]);
   const STATE_LABEL = { ok: ["OK", "hi"], warning: ["Partiel", "mid"], error: ["Erreur", "warn"], skipped: ["Non configurée", "lo"], blocked: ["Interdite (robots.txt)", "warn"], disabled: ["Désactivée", "lo"] };
 
   // ------------------------------------------------------------------ état
   const S = {
     profile: null, profiles: [], meta: null, offers: [], status: null,
-    track: {}, custom: [],
+    track: {}, custom: [], concours: null, cc: {}, ccFilter: "actifs",
     f: { cat: "all", q: "", status: "", source: "", sort: "score", onlyNew: false, idf: false, hide: true, gone: false },
     shown: PAGE, tab: "offres",
   };
@@ -83,6 +85,8 @@
     S.meta = meta; S.offers = data.offres || [];
     S.track = store.get(key("track"), {});
     S.custom = store.get(key("custom"), []);
+    S.cc = store.get(key("concours"), {});
+    S.concours = await getJSON(`profiles/${encodeURIComponent(S.profile)}/concours.json`).catch(() => null);
     store.set("suivi:profil", S.profile);
     const when = data.generated ? new Date(data.generated).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" }) : "jamais";
     $("#updated").textContent = `Profil : ${meta.name} · dernière collecte : ${when}`;
@@ -273,6 +277,76 @@
     }).join("") : `<div class="empty">Aucune échéance dans ce profil.</div>`;
   }
 
+  // ------------------------------------------------------------------ rendu : concours
+  function ccState(c) {
+    const o = daysFrom(c.opens), f = daysFrom(c.closes);
+    if (f !== null && f < 0) return { id: "closed", label: "Clôturé", cls: "lo" };
+    if (o !== null && o > 0) return { id: "soon", label: `Ouvre dans ${o} j`, cls: "mid" };
+    if (f !== null) return { id: "open", label: f === 0 ? "Ouvert · dernier jour" : `Ouvert · J-${f}`, cls: f <= 10 ? "warn" : "hi" };
+    return { id: "tbc", label: c.confirmed === false ? "Dates à confirmer" : "Au fil de l'eau", cls: "lo" };
+  }
+  const ccRank = { open: 0, soon: 1, tbc: 2, closed: 3 };
+  const ccMine = id => S.cc[id] || {};
+  function setCc(id, patch) { S.cc[id] = { ...S.cc[id], ...patch, updated: new Date().toISOString() }; store.set(key("concours"), S.cc); }
+
+  function renderConcours() {
+    const list = S.concours?.concours || [];
+    const items = list.map(c => ({ c, st: ccState(c), mine: ccMine(c.id) }));
+    const active = x => x.st.id !== "closed" && !CC_DROP.has(x.mine.status);
+    const open = items.filter(x => x.st.id === "open" && !CC_DROP.has(x.mine.status)).length;
+    $("#n-concours").textContent = open || "";
+    if (!list.length) { $("#cc-chips").innerHTML = ""; $("#concours").innerHTML = `<div class="empty">Aucun concours dans ce profil : ajoute un fichier <code>concours.json</code>.</div>`; return; }
+    const filters = [["actifs", "À suivre", items.filter(active).length], ["ouverts", "Ouverts maintenant", items.filter(x => x.st.id === "open").length], ["tous", "Tous", items.length]];
+    $("#cc-chips").innerHTML = filters.map(([id, l, n]) => `<button class="chip" type="button" data-ccf="${id}" aria-pressed="${S.ccFilter === id}">${l}<small>${n}</small></button>`).join("");
+    const shown = items.filter(x => S.ccFilter === "tous" || (S.ccFilter === "ouverts" ? x.st.id === "open" : active(x)))
+      .sort((a, b) => ccRank[a.st.id] - ccRank[b.st.id]
+        || (a.st.id === "soon" ? (a.c.opens || "").localeCompare(b.c.opens || "") : (a.c.closes || "9999").localeCompare(b.c.closes || "9999"))
+        || ({ hi: 0, mid: 1, lo: 2 }[a.c.fit] ?? 3) - ({ hi: 0, mid: 1, lo: 2 }[b.c.fit] ?? 3));
+    const upd = S.concours.updated ? ` Dates vérifiées le ${fmtDate(S.concours.updated)}.` : "";
+    $("#concours-intro").innerHTML = `Concours de la fonction publique (recherche, enseignement supérieur, statistique publique).${esc(upd)} Ton statut, ta check-list et tes notes restent dans ce navigateur ; la liste se modifie dans <code>profiles/${esc(S.profile)}/concours.json</code>.`;
+    $("#concours").innerHTML = shown.length ? shown.map(({ c, st, mine }) => {
+      const id = esc(c.id), url = safeUrl(c.url), done = mine.todo || {};
+      const status = mine.status || CC_STATUSES[0];
+      const dates = c.opens || c.closes
+        ? `<div class="cc-dates"><div><small>Ouverture</small><b>${c.opens ? fmtDate(c.opens) : "—"}</b></div><span aria-hidden="true">→</span><div><small>Clôture</small><b>${c.closes ? fmtDate(c.closes) : "—"}${c.closes_time ? ` <i>${esc(c.closes_time)}</i>` : ""}</b></div></div>`
+        : "";
+      const todo = (c.todo || []).length ? `<ul class="cc-todo">${c.todo.map((t, i) => `<li><label><input type="checkbox" data-cct="${id}" data-i="${i}"${done[i] ? " checked" : ""}> <span>${esc(t)}</span></label></li>`).join("")}</ul>` : "";
+      const progress = (c.todo || []).length ? ` · ${c.todo.filter((_, i) => done[i]).length}/${c.todo.length}` : "";
+      return `<article class="job cc ${st.id === "closed" || CC_DROP.has(status) ? "dim" : ""} cc-${st.id}" data-cc="${id}">
+        ${status !== CC_STATUSES[0] ? `<span class="stamp cc-stamp" aria-hidden="true">${esc(status)}</span>` : ""}
+        <div class="head"><span class="org">${esc(c.org)}</span><h3 class="title">${esc(c.title)}</h3></div>
+        <div class="badges"><span class="pill ${st.cls}">${esc(st.label)}</span>${c.fit ? `<span class="pill ${esc(c.fit)}">${FIT[c.fit] || ""}</span>` : ""}${c.kind ? `<span class="pill lo">${esc(c.kind)}</span>` : ""}${c.confirmed === false ? `<span class="pill mid">Estimation</span>` : ""}</div>
+        ${dates}
+        ${c.steps ? `<p class="cc-steps">${esc(c.steps)}</p>` : ""}
+        ${c.estimate ? `<p class="cc-steps">${esc(c.estimate)}</p>` : ""}
+        ${c.why ? `<p class="why">${esc(c.why)}</p>` : ""}
+        ${todo ? `<details class="more" ${status !== CC_STATUSES[0] && !CC_DROP.has(status) ? "open" : ""}><summary>À préparer${progress}</summary>${todo}</details>` : ""}
+        <details class="more" ${mine.notes ? "open" : ""}><summary>Mes notes</summary><textarea data-ccn="${id}" rows="3" placeholder="Labos contactés, sections choisies, pièces envoyées…">${esc(mine.notes || "")}</textarea></details>
+        <div class="foot">
+          <div class="links">${url ? `<a class="main" href="${esc(url)}" target="_blank" rel="noopener">Site officiel ↗</a>` : ""}</div>
+          <div class="right"><label>Mon statut <select data-ccs="${id}">${CC_STATUSES.map(x => `<option${x === status ? " selected" : ""}>${x}</option>`).join("")}</select></label></div>
+        </div>
+      </article>`;
+    }).join("") : `<div class="empty">Rien dans ce filtre.</div>`;
+  }
+
+  $("#cc-chips").addEventListener("click", e => { const b = e.target.closest("[data-ccf]"); if (b) { S.ccFilter = b.dataset.ccf; renderConcours(); } });
+  $("#concours").addEventListener("change", e => {
+    const t = e.target;
+    if (t.dataset.ccs) { setCc(t.dataset.ccs, { status: t.value }); renderConcours(); toast(`Statut : ${t.value}`); }
+    else if (t.dataset.cct) {
+      const todo = { ...(ccMine(t.dataset.cct).todo || {}), [t.dataset.i]: t.checked };
+      setCc(t.dataset.cct, { todo });
+      const c = (S.concours?.concours || []).find(x => x.id === t.dataset.cct);
+      const sum = t.closest("details")?.querySelector("summary");
+      if (c && sum) sum.textContent = `À préparer · ${c.todo.filter((_, i) => todo[i]).length}/${c.todo.length}`;
+    }
+  });
+  $("#concours").addEventListener("input", e => {
+    const id = e.target.dataset.ccn;
+    if (id) { clearTimeout(setCc.t); const v = e.target.value; setCc.t = setTimeout(() => setCc(id, { notes: v }), 400); }
+  });
+
   function renderLiens() {
     const groups = S.meta.liens || [];
     $("#liens").innerHTML = groups.length ? groups.map(g => `<section class="link-group"><h2>${esc(g.groupe)}</h2><ul>${
@@ -357,7 +431,7 @@
     if (i >= 0 && i < LANES.length) moveTo(uid, LANES[i]);
   });
 
-  function renderAll() { renderStats(); renderFilters(); renderList(); renderBoard(); renderEcheances(); renderLiens(); renderSources(); }
+  function renderAll() { renderStats(); renderFilters(); renderList(); renderBoard(); renderConcours(); renderEcheances(); renderLiens(); renderSources(); }
 
   // ------------------------------------------------------------------ suivi
   function snapshot(uid) {
@@ -452,7 +526,7 @@
   }
   $("#btn-export").addEventListener("click", () => {
     download(`suivi-${S.profile}-${new Date().toISOString().slice(0, 10)}.json`,
-      JSON.stringify({ version: 2, profile: S.profile, exported: new Date().toISOString(), track: S.track, custom: S.custom }, null, 1), "application/json");
+      JSON.stringify({ version: 2, profile: S.profile, exported: new Date().toISOString(), track: S.track, custom: S.custom, concours: S.cc }, null, 1), "application/json");
     toast("Suivi exporté");
   });
   $("#file-import").addEventListener("change", async e => {
@@ -462,6 +536,7 @@
       if (typeof data.track !== "object" || !Array.isArray(data.custom)) throw new Error();
       if (data.profile && data.profile !== S.profile) toast(`Attention : export du profil « ${data.profile} »`);
       S.track = { ...S.track, ...data.track };
+      if (data.concours && typeof data.concours === "object") { S.cc = { ...S.cc, ...data.concours }; store.set(key("concours"), S.cc); }
       const ids = new Set(S.custom.map(o => o.uid));
       S.custom = [...S.custom, ...data.custom.filter(o => o && o.uid && !ids.has(o.uid))];
       store.set(key("track"), S.track); store.set(key("custom"), S.custom); renderAll(); toast("Suivi importé");
@@ -490,7 +565,7 @@
   // Anciens liens en #onglet : on ouvre l'onglet puis on nettoie l'adresse
   {
     const fromHash = location.hash.slice(1);
-    let start = ["candidatures", "echeances", "liens", "sources"].includes(fromHash) ? fromHash : null;
+    let start = ["candidatures", "concours", "echeances", "liens", "sources"].includes(fromHash) ? fromHash : null;
     try { start = start || sessionStorage.getItem("suivi:onglet"); } catch {}
     if (location.hash) history.replaceState(null, "", location.pathname + location.search);
     if (start && start !== "offres") switchTab(start);
