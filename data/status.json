@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T11:28:17+00:00",
- "raw": 1359,
- "unique": 1104,
+ "generated": "2026-12-16T01:15:13+00:00",
+ "raw": 1345,
+ "unique": 1121,
  "sources": [
   {
    "id": "france_travail",
@@ -19,10 +19,10 @@
    "homepage": "https://www.adzuna.fr",
    "enabled": true,
    "state": "ok",
-   "count": 687,
+   "count": 682,
    "message": "",
    "warnings": [],
-   "seconds": 23.3
+   "seconds": 23.6
   },
   {
    "id": "cnrs",
@@ -30,10 +30,10 @@
    "homepage": "https://emploi.cnrs.fr/Offres/Recherche.aspx",
    "enabled": true,
    "state": "ok",
-   "count": 262,
+   "count": 261,
    "message": "",
    "warnings": [],
-   "seconds": 5.5
+   "seconds": 6.3
   },
   {
    "id": "inria",
@@ -41,10 +41,10 @@
    "homepage": "https://jobs.inria.fr/public/classic/fr/offres",
    "enabled": true,
    "state": "ok",
-   "count": 120,
+   "count": 125,
    "message": "",
    "warnings": [],
-   "seconds": 1.5
+   "seconds": 2.8
   },
   {
    "id": "sfds",
@@ -66,7 +66,7 @@
    "count": 16,
    "message": "",
    "warnings": [],
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "id": "hellowork",
@@ -84,10 +84,10 @@
    "homepage": "https://mail.google.com",
    "enabled": true,
    "state": "ok",
-   "count": 259,
+   "count": 246,
    "message": "",
    "warnings": [],
-   "seconds": 6.1
+   "seconds": 9.7
   },
   {
    "id": "rss",
