@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T11:43:17+00:00",
- "raw": 1439,
- "unique": 1275,
+ "generated": "2026-12-18T11:22:27+00:00",
+ "raw": 1431,
+ "unique": 1271,
  "sources": [
   {
    "id": "france_travail",
@@ -19,10 +19,10 @@
    "homepage": "https://www.adzuna.fr",
    "enabled": true,
    "state": "ok",
-   "count": 756,
+   "count": 731,
    "message": "",
    "warnings": [],
-   "seconds": 24.3
+   "seconds": 24.2
   },
   {
    "id": "cnrs",
@@ -30,7 +30,7 @@
    "homepage": "https://emploi.cnrs.fr/Offres/Recherche.aspx",
    "enabled": true,
    "state": "ok",
-   "count": 275,
+   "count": 276,
    "message": "",
    "warnings": [],
    "seconds": 6.3
@@ -41,10 +41,10 @@
    "homepage": "https://jobs.inria.fr/public/classic/fr/offres",
    "enabled": true,
    "state": "ok",
-   "count": 122,
+   "count": 127,
    "message": "",
    "warnings": [],
-   "seconds": 1.5
+   "seconds": 2.4
   },
   {
    "id": "sfds",
@@ -66,7 +66,7 @@
    "count": 16,
    "message": "",
    "warnings": [],
-   "seconds": 1.8
+   "seconds": 1.6
   },
   {
    "id": "hellowork",
@@ -83,11 +83,13 @@
    "label": "Alertes e-mail",
    "homepage": "https://mail.google.com",
    "enabled": true,
-   "state": "ok",
-   "count": 255,
+   "state": "warning",
+   "count": 266,
    "message": "",
-   "warnings": [],
-   "seconds": 6.3
+   "warnings": [
+    "aucune offre reconnue dans « 💫 2026, on fait l'bilan calmement  » (welcometothejungle.com)"
+   ],
+   "seconds": 6.4
   },
   {
    "id": "rss",
